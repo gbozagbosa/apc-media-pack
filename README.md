@@ -1,2 +1,5 @@
-# apc-media-pack
-APC presidential media pack, Day 1 to Day 7 (front page and Days 1-3)
+# APC Media Pack
+
+Day 1 to Day 7 posters, carousels, reels and words in English, Pidgin, Hausa, Yoruba and Igbo.
+
+Site: https://gbozagbosa.github.io/apc-media-pack/

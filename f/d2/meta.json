@@ -1,0 +1,1696 @@
+{
+ "day": 2,
+ "date": "2026-12-02",
+ "items": {
+  "C-FFS-HARMATTAN": {
+   "id": "C-FFS-HARMATTAN",
+   "slug": "ffs-harmattan",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.",
+    "page": 30,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Harmattan fires grow fast. Unplug before you go out.\n\nNo candles or open flames indoors. See any fire? Call 112 at once.\n\n1. Unplug appliances when you go out\n2. No candles or open flames indoors\n3. See fire? Call 112 at once\n\n✕ Burn bush or rubbish near homes\n✓ Unplug before you leave\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.” (APC Manifesto 2027–2031, page 30)",
+     "tags": "#PublicService #Nigeria #SafetyEmergency",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Unplug before you leave.",
+     "whatsapp": "*Harmattan fires grow fast. Unplug before you go out.*\nNo candles or open flames indoors. See any fire? Call 112 at once.\n\n1. Unplug appliances when you go out\n2. No candles or open flames indoors\n3. See fire? Call 112 at once\n\n✓ Unplug before you leave\n✕ Burn bush or rubbish near homes\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.” (APC Manifesto 2027–2031, page 30)\n\nUnplug before you leave.",
+     "sms": "FFS: Harmattan fires grow fast. Unplug before you go out. Unplug before you leave.",
+     "announcer": "Attention, please. This is a public message about the Federal Fire Service.\nHarmattan fires grow fast. Unplug before you go out.\nNo candles or open flames indoors. See any fire? Call 112 at once.\nHere is what to do.\nFirst, unplug appliances when you go out.\nNext, no candles or open flames indoors.\nThen, see fire? Call 112 at once.\nDo not do this: burn bush or rubbish near homes.\nDo this: unplug before you leave.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.\nThank you for listening.",
+     "tr": "en",
+     "quote": "Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.",
+     "page": 30,
+     "headline": "Harmattan fires grow fast. Unplug before you go out.",
+     "body": "FFS",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Harmattan fire dey spread fast. Unplug before you comot.\n\nNo candle or open fire inside house. You see any fire? Call 112 sharp sharp.\n\n1. Unplug your appliances when you dey go out\n2. No candle or open fire inside house\n3. You see fire? Call 112 sharp sharp\n\n✕ Burn bush or dirty near people house\n✓ Unplug before you comot\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “Make fire stations, equipment and coordination modern, and carry fire service small small reach every local government area.” (APC Manifesto 2027–2031, page 30)",
+     "tags": "#PublicService #Nigeria #SafetyEmergency",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Unplug before you comot.",
+     "whatsapp": "*Harmattan fire dey spread fast. Unplug before you comot.*\nNo candle or open fire inside house. You see any fire? Call 112 sharp sharp.\n\n1. Unplug your appliances when you dey go out\n2. No candle or open fire inside house\n3. You see fire? Call 112 sharp sharp\n\n✓ Unplug before you comot\n✕ Burn bush or dirty near people house\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “Make fire stations, equipment and coordination modern, and carry fire service small small reach every local government area.” (APC Manifesto 2027–2031, page 30)\n\nUnplug before you comot.",
+     "sms": "FFS: Harmattan fire dey spread fast. Unplug before you comot. Unplug before you comot.",
+     "announcer": "Abeg, listen well. Dis na public message about Federal Fire Service.\nHarmattan fire dey spread fast. Unplug before you comot.\nNo candle or open fire inside house. You see any fire? Call 112 sharp sharp.\nSee wetin you go do.\nFirst, unplug your appliances when you dey go out.\nNext, no candle or open fire inside house.\nDen, you see fire? Call 112 sharp sharp.\nNo do dis one: burn bush or dirty near people house.\nDo dis one: unplug before you comot.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: Make fire stations, equipment and coordination modern, and carry fire service small small reach every local government area.\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.",
+     "page": 30,
+     "headline": "Harmattan fire dey spread fast. Unplug before you comot.",
+     "body": "FFS",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Gobarar hunturu tana yaɗuwa da sauri. Cire toshe kafin ka fita.\n\nBabu kyandir ko wuta a buɗe a cikin gida. Ka ga wuta? Kira 112 nan take.\n\n1. Cire toshen kayan lantarki idan za ka fita\n2. Babu kyandir ko wuta a buɗe a cikin gida\n3. Ka ga wuta? Kira 112 nan take\n\n✕ Kona daji ko shara kusa da gidaje\n✓ Cire toshe kafin ka fita\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Zamanantar da tashoshin kashe gobara, kayan aiki da haɗin kai, tare da faɗaɗa ayyukan kashe gobara sannu a hankali zuwa kowace ƙaramar hukuma.” (Manufesto na APC 2027–2031, shafi na 30)",
+     "tags": "#PublicService #Nigeria #SafetyEmergency",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Cire toshe kafin ka fita.",
+     "whatsapp": "*Gobarar hunturu tana yaɗuwa da sauri. Cire toshe kafin ka fita.*\nBabu kyandir ko wuta a buɗe a cikin gida. Ka ga wuta? Kira 112 nan take.\n\n1. Cire toshen kayan lantarki idan za ka fita\n2. Babu kyandir ko wuta a buɗe a cikin gida\n3. Ka ga wuta? Kira 112 nan take\n\n✓ Cire toshe kafin ka fita\n✕ Kona daji ko shara kusa da gidaje\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Zamanantar da tashoshin kashe gobara, kayan aiki da haɗin kai, tare da faɗaɗa ayyukan kashe gobara sannu a hankali zuwa kowace ƙaramar hukuma.” (Manufesto na APC 2027–2031, shafi na 30)\n\nCire toshe kafin ka fita.",
+     "sms": "FFS: Gobarar hunturu tana yaɗuwa da sauri. Cire toshe kafin ka fita. Cire toshe kafin ka fita.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Federal Fire Service.\nGobarar hunturu tana yaɗuwa da sauri. Cire toshe kafin ka fita.\nBabu kyandir ko wuta a buɗe a cikin gida. Ka ga wuta? Kira 112 nan take.\nGa abin da za ku yi.\nDa farko, cire toshen kayan lantarki idan za ka fita.\nSannan, babu kyandir ko wuta a buɗe a cikin gida.\nBayan haka, ka ga wuta? Kira 112 nan take.\nKada ku yi wannan: kona daji ko shara kusa da gidaje.\nKu yi wannan: cire toshe kafin ka fita.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Zamanantar da tashoshin kashe gobara, kayan aiki da haɗin kai, tare da faɗaɗa ayyukan kashe gobara sannu a hankali zuwa kowace ƙaramar hukuma.\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.",
+     "page": 30,
+     "headline": "Gobarar hunturu tana yaɗuwa da sauri. Cire toshe kafin ka fita.",
+     "body": "FFS",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Iná ọ̀gìnnìtìn máa ń tàn kíákíá. Yọ wáyà kí ẹ tó jáde.\n\nKò sí àbẹ́là tàbí iná gbangba nínú ilé. Ẹ rí iná? Ẹ pe 112 lẹ́sẹ̀kẹsẹ̀.\n\n1. Ẹ yọ wáyà ẹ̀rọ yín tí ẹ bá ń jáde\n2. Kò sí àbẹ́là tàbí iná gbangba nínú ilé\n3. Ẹ rí iná? Ẹ pe 112 lẹ́sẹ̀kẹsẹ̀\n\n✕ Sun igbó tàbí pàǹtí lẹ́gbẹ̀ẹ́ ilé\n✓ Ẹ yọ wáyà kí ẹ tó jáde\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “Sọ àwọn ilé iṣẹ́ panápaná, ohun èlò àti ìṣètò wọn di ti ìgbàlódé, kí iṣẹ́ panápaná sì máa dé gbogbo ìjọba ìbílẹ̀ díẹ̀díẹ̀.” (Manifesto APC 2027–2031, ojú ìwé 30)",
+     "tags": "#PublicService #Nigeria #SafetyEmergency",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ yọ wáyà kí ẹ tó jáde.",
+     "whatsapp": "*Iná ọ̀gìnnìtìn máa ń tàn kíákíá. Yọ wáyà kí ẹ tó jáde.*\nKò sí àbẹ́là tàbí iná gbangba nínú ilé. Ẹ rí iná? Ẹ pe 112 lẹ́sẹ̀kẹsẹ̀.\n\n1. Ẹ yọ wáyà ẹ̀rọ yín tí ẹ bá ń jáde\n2. Kò sí àbẹ́là tàbí iná gbangba nínú ilé\n3. Ẹ rí iná? Ẹ pe 112 lẹ́sẹ̀kẹsẹ̀\n\n✓ Ẹ yọ wáyà kí ẹ tó jáde\n✕ Sun igbó tàbí pàǹtí lẹ́gbẹ̀ẹ́ ilé\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “Sọ àwọn ilé iṣẹ́ panápaná, ohun èlò àti ìṣètò wọn di ti ìgbàlódé, kí iṣẹ́ panápaná sì máa dé gbogbo ìjọba ìbílẹ̀ díẹ̀díẹ̀.” (Manifesto APC 2027–2031, ojú ìwé 30)\n\nẸ yọ wáyà kí ẹ tó jáde.",
+     "sms": "FFS: Iná ọ̀gìnnìtìn máa ń tàn kíákíá. Yọ wáyà kí ẹ tó jáde. Ẹ yọ wáyà kí ẹ tó jáde.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Federal Fire Service nìyí.\nIná ọ̀gìnnìtìn máa ń tàn kíákíá. Yọ wáyà kí ẹ tó jáde.\nKò sí àbẹ́là tàbí iná gbangba nínú ilé. Ẹ rí iná? Ẹ pe 112 lẹ́sẹ̀kẹsẹ̀.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ yọ wáyà ẹ̀rọ yín tí ẹ bá ń jáde.\nLẹ́yìn náà, kò sí àbẹ́là tàbí iná gbangba nínú ilé.\nLẹ́yìn ìyẹn, Ẹ rí iná? Ẹ pe 112 lẹ́sẹ̀kẹsẹ̀.\nẸ má ṣe èyí: sun igbó tàbí pàǹtí lẹ́gbẹ̀ẹ́ ilé.\nẸ ṣe èyí: Ẹ yọ wáyà kí ẹ tó jáde.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: Sọ àwọn ilé iṣẹ́ panápaná, ohun èlò àti ìṣètò wọn di ti ìgbàlódé, kí iṣẹ́ panápaná sì máa dé gbogbo ìjọba ìbílẹ̀ díẹ̀díẹ̀.\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.",
+     "page": 30,
+     "headline": "Iná ọ̀gìnnìtìn máa ń tàn kíákíá. Yọ wáyà kí ẹ tó jáde.",
+     "body": "FFS",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Ọkụ oge harmattan na-agbasa ngwa ngwa. Wepụ plọg tupu ị pụọ.\n\nKandụl ma ọ bụ ọkụ ghere oghe abụghị n’ime ụlọ. Ị hụ ọkụ? Kpọọ 112 ozugbo.\n\n1. Wepụ plọg ngwa eletrik mgbe ị na-apụ\n2. Kandụl ma ọ bụ ọkụ ghere oghe abụghị n’ime ụlọ\n3. Ị hụ ọkụ? Kpọọ 112 ozugbo\n\n✕ Ịgba ọhịa ma ọ bụ unyi ọkụ n’akụkụ ụlọ\n✓ Wepụ plọg tupu ị pụọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Ime ka ọdụ ndị mgbanyụ ọkụ, ngwa ọrụ na nhazi ha bụrụ nke ọgbara ọhụrụ, ma jiri nwayọọ gbasaa ọrụ mgbanyụ ọkụ ruo ọchịchị ime obodo ọ bụla.” (Manifesto APC 2027–2031, peeji 30)",
+     "tags": "#PublicService #Nigeria #SafetyEmergency",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Wepụ plọg tupu ị pụọ.",
+     "whatsapp": "*Ọkụ oge harmattan na-agbasa ngwa ngwa. Wepụ plọg tupu ị pụọ.*\nKandụl ma ọ bụ ọkụ ghere oghe abụghị n’ime ụlọ. Ị hụ ọkụ? Kpọọ 112 ozugbo.\n\n1. Wepụ plọg ngwa eletrik mgbe ị na-apụ\n2. Kandụl ma ọ bụ ọkụ ghere oghe abụghị n’ime ụlọ\n3. Ị hụ ọkụ? Kpọọ 112 ozugbo\n\n✓ Wepụ plọg tupu ị pụọ\n✕ Ịgba ọhịa ma ọ bụ unyi ọkụ n’akụkụ ụlọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Ime ka ọdụ ndị mgbanyụ ọkụ, ngwa ọrụ na nhazi ha bụrụ nke ọgbara ọhụrụ, ma jiri nwayọọ gbasaa ọrụ mgbanyụ ọkụ ruo ọchịchị ime obodo ọ bụla.” (Manifesto APC 2027–2031, peeji 30)\n\nWepụ plọg tupu ị pụọ.",
+     "sms": "FFS: Ọkụ oge harmattan na-agbasa ngwa ngwa. Wepụ plọg tupu ị pụọ. Wepụ plọg tupu ị pụọ.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Federal Fire Service.\nỌkụ oge harmattan na-agbasa ngwa ngwa. Wepụ plọg tupu ị pụọ.\nKandụl ma ọ bụ ọkụ ghere oghe abụghị n’ime ụlọ. Ị hụ ọkụ? Kpọọ 112 ozugbo.\nNke a bụ ihe unu ga-eme.\nNke mbụ, wepụ plọg ngwa eletrik mgbe ị na-apụ.\nỌzọ, kandụl ma ọ bụ ọkụ ghere oghe abụghị n’ime ụlọ.\nMgbe ahụ, Ị hụ ọkụ? Kpọọ 112 ozugbo.\nEmela nke a: ịgba ọhịa ma ọ bụ unyi ọkụ n’akụkụ ụlọ.\nMee nke a: wepụ plọg tupu ị pụọ.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Ime ka ọdụ ndị mgbanyụ ọkụ, ngwa ọrụ na nhazi ha bụrụ nke ọgbara ọhụrụ, ma jiri nwayọọ gbasaa ọrụ mgbanyụ ọkụ ruo ọchịchị ime obodo ọ bụla.\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "Modernise fire stations, equipment and coordination, extending fire-service coverage progressively towards every local government area.",
+     "page": 30,
+     "headline": "Ọkụ oge harmattan na-agbasa ngwa ngwa. Wepụ plọg tupu ị pụọ.",
+     "body": "FFS",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-PTDF-OFFICIAL-PORTAL": {
+   "id": "C-PTDF-OFFICIAL-PORTAL",
+   "slug": "ptdf-official-portal",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+    "page": 42,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "PTDF scholarship? Apply only on scholarship.ptdf.gov.ng.\n\nApply only on scholarship.ptdf.gov.ng. PTDF has warned about fake portals.\n\n1. Watch ptdf.gov.ng for the application window\n2. Apply only on scholarship.ptdf.gov.ng\n3. Ignore other links and messages\n\n✕ Use any other scholarship portal or link\n✓ Check news on ptdf.gov.ng\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills” (APC Manifesto 2027–2031, page 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check news on ptdf.gov.ng.",
+     "whatsapp": "*PTDF scholarship? Apply only on scholarship.ptdf.gov.ng.*\nApply only on scholarship.ptdf.gov.ng. PTDF has warned about fake portals.\n\n1. Watch ptdf.gov.ng for the application window\n2. Apply only on scholarship.ptdf.gov.ng\n3. Ignore other links and messages\n\n✓ Check news on ptdf.gov.ng\n✕ Use any other scholarship portal or link\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills” (APC Manifesto 2027–2031, page 42)\n\nCheck news on ptdf.gov.ng.",
+     "sms": "PTDF: PTDF scholarship? Apply only on scholarship.ptdf.gov.ng. Check news on ptdf.gov.ng.",
+     "announcer": "Attention, please. This is a public message about the Petroleum Technology Development Fund.\nPTDF scholarship? Apply only on scholarship.ptdf.gov.ng.\nApply only on scholarship.ptdf.gov.ng. PTDF has warned about fake portals.\nHere is what to do.\nFirst, watch ptdf.gov.ng for the application window.\nNext, apply only on scholarship.ptdf.gov.ng.\nThen, ignore other links and messages.\nDo not do this: use any other scholarship portal or link.\nDo this: check news on ptdf.gov.ng.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "PTDF scholarship? Apply only on scholarship.ptdf.gov.ng.",
+     "body": "PTDF",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "PTDF scholarship? Use only one portal.\n\nApply only for scholarship.ptdf.gov.ng. PTDF don warn about fake portal.\n\n1. Dey watch ptdf.gov.ng for when application go open\n2. Apply only for scholarship.ptdf.gov.ng\n3. Ignore any other link and message\n\n✕ Use any other scholarship portal or link\n✓ Check news for ptdf.gov.ng\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go raise di quality of learning, STEMM sabi, and skills wey go give work” (APC Manifesto 2027–2031, page 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check news for ptdf.gov.ng.",
+     "whatsapp": "*PTDF scholarship? Use only one portal.*\nApply only for scholarship.ptdf.gov.ng. PTDF don warn about fake portal.\n\n1. Dey watch ptdf.gov.ng for when application go open\n2. Apply only for scholarship.ptdf.gov.ng\n3. Ignore any other link and message\n\n✓ Check news for ptdf.gov.ng\n✕ Use any other scholarship portal or link\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go raise di quality of learning, STEMM sabi, and skills wey go give work” (APC Manifesto 2027–2031, page 42)\n\nCheck news for ptdf.gov.ng.",
+     "sms": "PTDF: PTDF scholarship? Use only one portal. Check news for ptdf.gov.ng.",
+     "announcer": "Abeg, listen well. Dis na public message about Petroleum Technology Development Fund.\nPTDF scholarship? Use only one portal.\nApply only for scholarship.ptdf.gov.ng. PTDF don warn about fake portal.\nSee wetin you go do.\nFirst, dey watch ptdf.gov.ng for when application go open.\nNext, apply only for scholarship.ptdf.gov.ng.\nDen, ignore any other link and message.\nNo do dis one: use any other scholarship portal or link.\nDo dis one: check news for ptdf.gov.ng.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go raise di quality of learning, STEMM sabi, and skills wey go give work\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "PTDF scholarship? Use only one portal.",
+     "body": "PTDF",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Tallafin karatu na PTDF? Yi amfani da shafi ɗaya kawai.\n\nNemi tallafi a scholarship.ptdf.gov.ng kaɗai. PTDF ta yi gargaɗi game da shafukan bogi.\n\n1. Kula da ptdf.gov.ng don lokacin buɗe neman tallafi\n2. Nemi tallafi a scholarship.ptdf.gov.ng kaɗai\n3. Yi watsi da sauran hanyoyin haɗi da saƙonni\n\n✕ Amfani da wani shafi ko hanyar haɗi ta tallafin karatu\n✓ Duba labarai a ptdf.gov.ng\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki” (Manufesto na APC 2027–2031, shafi na 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Duba labarai a ptdf.gov.ng.",
+     "whatsapp": "*Tallafin karatu na PTDF? Yi amfani da shafi ɗaya kawai.*\nNemi tallafi a scholarship.ptdf.gov.ng kaɗai. PTDF ta yi gargaɗi game da shafukan bogi.\n\n1. Kula da ptdf.gov.ng don lokacin buɗe neman tallafi\n2. Nemi tallafi a scholarship.ptdf.gov.ng kaɗai\n3. Yi watsi da sauran hanyoyin haɗi da saƙonni\n\n✓ Duba labarai a ptdf.gov.ng\n✕ Amfani da wani shafi ko hanyar haɗi ta tallafin karatu\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki” (Manufesto na APC 2027–2031, shafi na 42)\n\nDuba labarai a ptdf.gov.ng.",
+     "sms": "PTDF: Tallafin karatu na PTDF? Yi amfani da shafi ɗaya kawai. Duba labarai a ptdf.gov.ng.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Petroleum Technology Development Fund.\nTallafin karatu na PTDF? Yi amfani da shafi ɗaya kawai.\nNemi tallafi a scholarship.ptdf.gov.ng kaɗai. PTDF ta yi gargaɗi game da shafukan bogi.\nGa abin da za ku yi.\nDa farko, kula da ptdf.gov.ng don lokacin buɗe neman tallafi.\nSannan, nemi tallafi a scholarship.ptdf.gov.ng kaɗai.\nBayan haka, yi watsi da sauran hanyoyin haɗi da saƙonni.\nKada ku yi wannan: amfani da wani shafi ko hanyar haɗi ta tallafin karatu.\nKu yi wannan: duba labarai a ptdf.gov.ng.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Tallafin karatu na PTDF? Yi amfani da shafi ɗaya kawai.",
+     "body": "PTDF",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Ẹ̀bùn ẹ̀kọ́ PTDF? Ẹ lo ojú-òpó kan ṣoṣo.\n\nẸ forúkọ sílẹ̀ lórí scholarship.ptdf.gov.ng nìkan. PTDF ti kìlọ̀ nípa àwọn ojú-òpó ayédèrú.\n\n1. Ẹ máa wo ptdf.gov.ng fún ìgbà tí ìforúkọsílẹ̀ máa ṣí\n2. Ẹ forúkọ sílẹ̀ lórí scholarship.ptdf.gov.ng nìkan\n3. Ẹ ṣàìka àwọn ìjápọ̀ àti ọ̀rọ̀ mìíràn sí\n\n✕ Lo ojú-òpó tàbí ìjápọ̀ ẹ̀bùn ẹ̀kọ́ mìíràn\n✓ Ẹ wo ìròyìn lórí ptdf.gov.ng\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá” (Manifesto APC 2027–2031, ojú ìwé 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ wo ìròyìn lórí ptdf.gov.ng.",
+     "whatsapp": "*Ẹ̀bùn ẹ̀kọ́ PTDF? Ẹ lo ojú-òpó kan ṣoṣo.*\nẸ forúkọ sílẹ̀ lórí scholarship.ptdf.gov.ng nìkan. PTDF ti kìlọ̀ nípa àwọn ojú-òpó ayédèrú.\n\n1. Ẹ máa wo ptdf.gov.ng fún ìgbà tí ìforúkọsílẹ̀ máa ṣí\n2. Ẹ forúkọ sílẹ̀ lórí scholarship.ptdf.gov.ng nìkan\n3. Ẹ ṣàìka àwọn ìjápọ̀ àti ọ̀rọ̀ mìíràn sí\n\n✓ Ẹ wo ìròyìn lórí ptdf.gov.ng\n✕ Lo ojú-òpó tàbí ìjápọ̀ ẹ̀bùn ẹ̀kọ́ mìíràn\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá” (Manifesto APC 2027–2031, ojú ìwé 42)\n\nẸ wo ìròyìn lórí ptdf.gov.ng.",
+     "sms": "PTDF: Ẹ̀bùn ẹ̀kọ́ PTDF? Ẹ lo ojú-òpó kan ṣoṣo. Ẹ wo ìròyìn lórí ptdf.gov.ng.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Petroleum Technology Development Fund nìyí.\nẸ̀bùn ẹ̀kọ́ PTDF? Ẹ lo ojú-òpó kan ṣoṣo.\nẸ forúkọ sílẹ̀ lórí scholarship.ptdf.gov.ng nìkan. PTDF ti kìlọ̀ nípa àwọn ojú-òpó ayédèrú.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ máa wo ptdf.gov.ng fún ìgbà tí ìforúkọsílẹ̀ máa ṣí.\nLẹ́yìn náà, Ẹ forúkọ sílẹ̀ lórí scholarship.ptdf.gov.ng nìkan.\nLẹ́yìn ìyẹn, Ẹ ṣàìka àwọn ìjápọ̀ àti ọ̀rọ̀ mìíràn sí.\nẸ má ṣe èyí: lo ojú-òpó tàbí ìjápọ̀ ẹ̀bùn ẹ̀kọ́ mìíràn.\nẸ ṣe èyí: Ẹ wo ìròyìn lórí ptdf.gov.ng.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Ẹ̀bùn ẹ̀kọ́ PTDF? Ẹ lo ojú-òpó kan ṣoṣo.",
+     "body": "PTDF",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Ohere agụmakwụkwọ PTDF? Jiri naanị otu portal.\n\nTinye akwụkwọ naanị na scholarship.ptdf.gov.ng. PTDF adọla aka ná ntị maka portal adịgboroja.\n\n1. Lelee ptdf.gov.ng maka mgbe a ga-emepe ntinye akwụkwọ\n2. Tinye akwụkwọ naanị na scholarship.ptdf.gov.ng\n3. Leghara njikọ na ozi ndị ọzọ anya\n\n✕ Iji portal ma ọ bụ njikọ agụmakwụkwọ ọzọ\n✓ Lelee akụkọ na ptdf.gov.ng\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ” (Manifesto APC 2027–2031, peeji 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Lelee akụkọ na ptdf.gov.ng.",
+     "whatsapp": "*Ohere agụmakwụkwọ PTDF? Jiri naanị otu portal.*\nTinye akwụkwọ naanị na scholarship.ptdf.gov.ng. PTDF adọla aka ná ntị maka portal adịgboroja.\n\n1. Lelee ptdf.gov.ng maka mgbe a ga-emepe ntinye akwụkwọ\n2. Tinye akwụkwọ naanị na scholarship.ptdf.gov.ng\n3. Leghara njikọ na ozi ndị ọzọ anya\n\n✓ Lelee akụkọ na ptdf.gov.ng\n✕ Iji portal ma ọ bụ njikọ agụmakwụkwọ ọzọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ” (Manifesto APC 2027–2031, peeji 42)\n\nLelee akụkọ na ptdf.gov.ng.",
+     "sms": "PTDF: Ohere agụmakwụkwọ PTDF? Jiri naanị otu portal. Lelee akụkọ na ptdf.gov.ng.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Petroleum Technology Development Fund.\nOhere agụmakwụkwọ PTDF? Jiri naanị otu portal.\nTinye akwụkwọ naanị na scholarship.ptdf.gov.ng. PTDF adọla aka ná ntị maka portal adịgboroja.\nNke a bụ ihe unu ga-eme.\nNke mbụ, lelee ptdf.gov.ng maka mgbe a ga-emepe ntinye akwụkwọ.\nỌzọ, tinye akwụkwọ naanị na scholarship.ptdf.gov.ng.\nMgbe ahụ, leghara njikọ na ozi ndị ọzọ anya.\nEmela nke a: iji portal ma ọ bụ njikọ agụmakwụkwọ ọzọ.\nMee nke a: lelee akụkọ na ptdf.gov.ng.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Ohere agụmakwụkwọ PTDF? Jiri naanị otu portal.",
+     "body": "PTDF",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-NAHCON-NO-SLOT-SELLERS": {
+   "id": "C-NAHCON-NO-SLOT-SELLERS",
+   "slug": "nahcon-no-slot-sellers",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Protect Consumers And Household Purchasing Power",
+    "page": 48,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "No one can sell you a special Hajj slot.\n\nPay only through your State Pilgrims Welfare Board, a Hajj Savings Bank or a licensed tour operator.\n\n1. Pay only through your State Pilgrims Welfare Board\n2. Or a Hajj Savings Bank or licensed tour operator\n3. Ignore calls offering special slots\n\n✕ Pay anyone for a guaranteed or special slot\n✓ Rely only on official NAHCON notices\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Protect Consumers And Household Purchasing Power” (APC Manifesto 2027–2031, page 48)",
+     "tags": "#PublicService #Nigeria #SocialWelfare",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Rely only on official NAHCON notices.",
+     "whatsapp": "*No one can sell you a special Hajj slot.*\nPay only through your State Pilgrims Welfare Board, a Hajj Savings Bank or a licensed tour operator.\n\n1. Pay only through your State Pilgrims Welfare Board\n2. Or a Hajj Savings Bank or licensed tour operator\n3. Ignore calls offering special slots\n\n✓ Rely only on official NAHCON notices\n✕ Pay anyone for a guaranteed or special slot\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Protect Consumers And Household Purchasing Power” (APC Manifesto 2027–2031, page 48)\n\nRely only on official NAHCON notices.",
+     "sms": "NAHCON: No one can sell you a special Hajj slot. Rely only on official NAHCON notices.",
+     "announcer": "Attention, please. This is a public message about the National Hajj Commission of Nigeria.\nNo one can sell you a special Hajj slot.\nPay only through your State Pilgrims Welfare Board, a Hajj Savings Bank or a licensed tour operator.\nHere is what to do.\nFirst, pay only through your State Pilgrims Welfare Board.\nNext, or a Hajj Savings Bank or licensed tour operator.\nThen, ignore calls offering special slots.\nDo not do this: pay anyone for a guaranteed or special slot.\nDo this: rely only on official NAHCON notices.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Protect Consumers And Household Purchasing Power\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "No one can sell you a special Hajj slot.",
+     "body": "NAHCON",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Nobody fit sell you special Hajj slot.\n\nPay only through your State Pilgrims Welfare Board, Hajj Savings Bank or tour operator wey get licence.\n\n1. Pay only through your State Pilgrims Welfare Board\n2. Or Hajj Savings Bank or licensed tour operator\n3. Ignore call wey dey offer special slot\n\n✕ Pay anybody for guaranteed or special slot\n✓ Trust only official notice from NAHCON\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go protect customers and di money wey every house fit take buy tins” (APC Manifesto 2027–2031, page 48)",
+     "tags": "#PublicService #Nigeria #SocialWelfare",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Trust only official notice from NAHCON.",
+     "whatsapp": "*Nobody fit sell you special Hajj slot.*\nPay only through your State Pilgrims Welfare Board, Hajj Savings Bank or tour operator wey get licence.\n\n1. Pay only through your State Pilgrims Welfare Board\n2. Or Hajj Savings Bank or licensed tour operator\n3. Ignore call wey dey offer special slot\n\n✓ Trust only official notice from NAHCON\n✕ Pay anybody for guaranteed or special slot\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go protect customers and di money wey every house fit take buy tins” (APC Manifesto 2027–2031, page 48)\n\nTrust only official notice from NAHCON.",
+     "sms": "NAHCON: Nobody fit sell you special Hajj slot. Trust only official notice from NAHCON.",
+     "announcer": "Abeg, listen well. Dis na public message about National Hajj Commission of Nigeria.\nNobody fit sell you special Hajj slot.\nPay only through your State Pilgrims Welfare Board, Hajj Savings Bank or tour operator wey get licence.\nSee wetin you go do.\nFirst, pay only through your State Pilgrims Welfare Board.\nNext, or Hajj Savings Bank or licensed tour operator.\nDen, ignore call wey dey offer special slot.\nNo do dis one: pay anybody for guaranteed or special slot.\nDo dis one: trust only official notice from NAHCON.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go protect customers and di money wey every house fit take buy tins\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Nobody fit sell you special Hajj slot.",
+     "body": "NAHCON",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Babu wanda zai iya sayar maka da gurbin Hajji na musamman.\n\nBiya ta Hukumar Jin Daɗin Alhazai ta jiharka, Bankin Ajiyar Hajji ko kamfanin jigilar alhazai mai lasisi kaɗai.\n\n1. Biya ta Hukumar Jin Daɗin Alhazai ta jiharka kaɗai\n2. Ko Bankin Ajiyar Hajji ko kamfani mai lasisi\n3. Yi watsi da kiran da ke tayin gurbi na musamman\n\n✕ Biyan kowa don gurbi tabbatacce ko na musamman\n✓ Dogara da sanarwar NAHCON ta hukuma kaɗai\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu kare masu sayayya da ƙarfin sayayyar gidaje” (Manufesto na APC 2027–2031, shafi na 48)",
+     "tags": "#PublicService #Nigeria #SocialWelfare",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Dogara da sanarwar NAHCON ta hukuma kaɗai.",
+     "whatsapp": "*Babu wanda zai iya sayar maka da gurbin Hajji na musamman.*\nBiya ta Hukumar Jin Daɗin Alhazai ta jiharka, Bankin Ajiyar Hajji ko kamfanin jigilar alhazai mai lasisi kaɗai.\n\n1. Biya ta Hukumar Jin Daɗin Alhazai ta jiharka kaɗai\n2. Ko Bankin Ajiyar Hajji ko kamfani mai lasisi\n3. Yi watsi da kiran da ke tayin gurbi na musamman\n\n✓ Dogara da sanarwar NAHCON ta hukuma kaɗai\n✕ Biyan kowa don gurbi tabbatacce ko na musamman\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu kare masu sayayya da ƙarfin sayayyar gidaje” (Manufesto na APC 2027–2031, shafi na 48)\n\nDogara da sanarwar NAHCON ta hukuma kaɗai.",
+     "sms": "NAHCON: Babu wanda zai iya sayar maka da gurbin Hajji na musamman. Dogara da sanarwar NAHCON ta hukuma kaɗai.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da National Hajj Commission of Nigeria.\nBabu wanda zai iya sayar maka da gurbin Hajji na musamman.\nBiya ta Hukumar Jin Daɗin Alhazai ta jiharka, Bankin Ajiyar Hajji ko kamfanin jigilar alhazai mai lasisi kaɗai.\nGa abin da za ku yi.\nDa farko, biya ta Hukumar Jin Daɗin Alhazai ta jiharka kaɗai.\nSannan, ko Bankin Ajiyar Hajji ko kamfani mai lasisi.\nBayan haka, yi watsi da kiran da ke tayin gurbi na musamman.\nKada ku yi wannan: biyan kowa don gurbi tabbatacce ko na musamman.\nKu yi wannan: dogara da sanarwar NAHCON ta hukuma kaɗai.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu kare masu sayayya da ƙarfin sayayyar gidaje\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Babu wanda zai iya sayar maka da gurbin Hajji na musamman.",
+     "body": "NAHCON",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Kò sí ẹni tó lè ta àyè Hajj pàtàkì fún yín.\n\nẸ sanwó nípasẹ̀ Àjọ Àlàáfíà Àwọn Arìnrìn-àjò Mímọ́ ti ìpínlẹ̀ yín, Hajj Savings Bank tàbí olùṣètò ìrìn-àjò tó ní ìwé-àṣẹ nìkan.\n\n1. Ẹ sanwó nípasẹ̀ Àjọ Àlàáfíà Àwọn Arìnrìn-àjò Mímọ́ ti ìpínlẹ̀ yín nìkan\n2. Tàbí Hajj Savings Bank tàbí olùṣètò tó ní ìwé-àṣẹ\n3. Ẹ ṣàìka ìpè tó ń fún yín ní àyè pàtàkì sí\n\n✕ San owó fún ẹnikẹ́ni fún àyè tí a fi dá yín lójú tàbí àyè pàtàkì\n✓ Ẹ gbẹ́kẹ̀lé ìkéde NAHCON ti ìjọba nìkan\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé” (Manifesto APC 2027–2031, ojú ìwé 48)",
+     "tags": "#PublicService #Nigeria #SocialWelfare",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ gbẹ́kẹ̀lé ìkéde NAHCON ti ìjọba nìkan.",
+     "whatsapp": "*Kò sí ẹni tó lè ta àyè Hajj pàtàkì fún yín.*\nẸ sanwó nípasẹ̀ Àjọ Àlàáfíà Àwọn Arìnrìn-àjò Mímọ́ ti ìpínlẹ̀ yín, Hajj Savings Bank tàbí olùṣètò ìrìn-àjò tó ní ìwé-àṣẹ nìkan.\n\n1. Ẹ sanwó nípasẹ̀ Àjọ Àlàáfíà Àwọn Arìnrìn-àjò Mímọ́ ti ìpínlẹ̀ yín nìkan\n2. Tàbí Hajj Savings Bank tàbí olùṣètò tó ní ìwé-àṣẹ\n3. Ẹ ṣàìka ìpè tó ń fún yín ní àyè pàtàkì sí\n\n✓ Ẹ gbẹ́kẹ̀lé ìkéde NAHCON ti ìjọba nìkan\n✕ San owó fún ẹnikẹ́ni fún àyè tí a fi dá yín lójú tàbí àyè pàtàkì\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé” (Manifesto APC 2027–2031, ojú ìwé 48)\n\nẸ gbẹ́kẹ̀lé ìkéde NAHCON ti ìjọba nìkan.",
+     "sms": "NAHCON: Kò sí ẹni tó lè ta àyè Hajj pàtàkì fún yín. Ẹ gbẹ́kẹ̀lé ìkéde NAHCON ti ìjọba nìkan.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa National Hajj Commission of Nigeria nìyí.\nKò sí ẹni tó lè ta àyè Hajj pàtàkì fún yín.\nẸ sanwó nípasẹ̀ Àjọ Àlàáfíà Àwọn Arìnrìn-àjò Mímọ́ ti ìpínlẹ̀ yín, Hajj Savings Bank tàbí olùṣètò ìrìn-àjò tó ní ìwé-àṣẹ nìkan.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ sanwó nípasẹ̀ Àjọ Àlàáfíà Àwọn Arìnrìn-àjò Mímọ́ ti ìpínlẹ̀ yín nìkan.\nLẹ́yìn náà, tàbí Hajj Savings Bank tàbí olùṣètò tó ní ìwé-àṣẹ.\nLẹ́yìn ìyẹn, Ẹ ṣàìka ìpè tó ń fún yín ní àyè pàtàkì sí.\nẸ má ṣe èyí: san owó fún ẹnikẹ́ni fún àyè tí a fi dá yín lójú tàbí àyè pàtàkì.\nẸ ṣe èyí: Ẹ gbẹ́kẹ̀lé ìkéde NAHCON ti ìjọba nìkan.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Kò sí ẹni tó lè ta àyè Hajj pàtàkì fún yín.",
+     "body": "NAHCON",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Ọ dịghị onye nwere ike ire gị ohere Hajj pụrụ iche.\n\nKwụọ ụgwọ naanị site na State Pilgrims Welfare Board gị, Hajj Savings Bank ma ọ bụ onye nhazi njem nwere ikikere.\n\n1. Kwụọ ụgwọ naanị site na State Pilgrims Welfare Board gị\n2. Ma ọ bụ Hajj Savings Bank ma ọ bụ onye nhazi nwere ikikere\n3. Leghara oku na-enye ohere pụrụ iche anya\n\n✕ Ịkwụ onye ọ bụla ego maka ohere ekwenyesiri ike ma ọ bụ pụrụ iche\n✓ Tụkwasị naanị ọkwa NAHCON nke gọọmentị obi\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe” (Manifesto APC 2027–2031, peeji 48)",
+     "tags": "#PublicService #Nigeria #SocialWelfare",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Tụkwasị naanị ọkwa NAHCON nke gọọmentị obi.",
+     "whatsapp": "*Ọ dịghị onye nwere ike ire gị ohere Hajj pụrụ iche.*\nKwụọ ụgwọ naanị site na State Pilgrims Welfare Board gị, Hajj Savings Bank ma ọ bụ onye nhazi njem nwere ikikere.\n\n1. Kwụọ ụgwọ naanị site na State Pilgrims Welfare Board gị\n2. Ma ọ bụ Hajj Savings Bank ma ọ bụ onye nhazi nwere ikikere\n3. Leghara oku na-enye ohere pụrụ iche anya\n\n✓ Tụkwasị naanị ọkwa NAHCON nke gọọmentị obi\n✕ Ịkwụ onye ọ bụla ego maka ohere ekwenyesiri ike ma ọ bụ pụrụ iche\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe” (Manifesto APC 2027–2031, peeji 48)\n\nTụkwasị naanị ọkwa NAHCON nke gọọmentị obi.",
+     "sms": "NAHCON: Ọ dịghị onye nwere ike ire gị ohere Hajj pụrụ iche. Tụkwasị naanị ọkwa NAHCON nke gọọmentị obi.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara National Hajj Commission of Nigeria.\nỌ dịghị onye nwere ike ire gị ohere Hajj pụrụ iche.\nKwụọ ụgwọ naanị site na State Pilgrims Welfare Board gị, Hajj Savings Bank ma ọ bụ onye nhazi njem nwere ikikere.\nNke a bụ ihe unu ga-eme.\nNke mbụ, kwụọ ụgwọ naanị site na State Pilgrims Welfare Board gị.\nỌzọ, ma ọ bụ Hajj Savings Bank ma ọ bụ onye nhazi nwere ikikere.\nMgbe ahụ, leghara oku na-enye ohere pụrụ iche anya.\nEmela nke a: ịkwụ onye ọ bụla ego maka ohere ekwenyesiri ike ma ọ bụ pụrụ iche.\nMee nke a: tụkwasị naanị ọkwa NAHCON nke gọọmentị obi.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Ọ dịghị onye nwere ike ire gị ohere Hajj pụrụ iche.",
+     "body": "NAHCON",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-NDDC-SCHOLARSHIP-PORTAL": {
+   "id": "C-NDDC-SCHOLARSHIP-PORTAL",
+   "slug": "nddc-scholarship-portal",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+    "page": 42,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "NDDC scholarship news comes from one place.\n\nNDDC scholarship news comes only through scholarship.nddc.gov.ng. Never pay for a place.\n\n1. Check only scholarship.nddc.gov.ng\n2. Ignore emails asking you to pay\n3. Not sure? Check nddc.gov.ng\n\n✕ Pay anyone for a scholarship place\n✓ Verify everything on nddc.gov.ng\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills” (APC Manifesto 2027–2031, page 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Verify everything on nddc.gov.ng.",
+     "whatsapp": "*NDDC scholarship news comes from one place.*\nNDDC scholarship news comes only through scholarship.nddc.gov.ng. Never pay for a place.\n\n1. Check only scholarship.nddc.gov.ng\n2. Ignore emails asking you to pay\n3. Not sure? Check nddc.gov.ng\n\n✓ Verify everything on nddc.gov.ng\n✕ Pay anyone for a scholarship place\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills” (APC Manifesto 2027–2031, page 42)\n\nVerify everything on nddc.gov.ng.",
+     "sms": "NDDC: NDDC scholarship news comes from one place. Verify everything on nddc.gov.ng.",
+     "announcer": "Attention, please. This is a public message about the Niger Delta Development Commission.\nNDDC scholarship news comes from one place.\nNDDC scholarship news comes only through scholarship.nddc.gov.ng. Never pay for a place.\nHere is what to do.\nFirst, check only scholarship.nddc.gov.ng.\nNext, ignore emails asking you to pay.\nThen, not sure? Check nddc.gov.ng.\nDo not do this: pay anyone for a scholarship place.\nDo this: verify everything on nddc.gov.ng.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "NDDC scholarship news comes from one place.",
+     "body": "NDDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Scholarship email dey ask for money? Stop.\n\nNDDC scholarship news dey come only through scholarship.nddc.gov.ng. No ever pay for place.\n\n1. Check only scholarship.nddc.gov.ng\n2. Ignore email wey ask you to pay\n3. You no sure? Check nddc.gov.ng\n\n✕ Pay anybody for scholarship place\n✓ Confirm everything for nddc.gov.ng\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go raise di quality of learning, STEMM sabi, and skills wey go give work” (APC Manifesto 2027–2031, page 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Confirm everything for nddc.gov.ng.",
+     "whatsapp": "*Scholarship email dey ask for money? Stop.*\nNDDC scholarship news dey come only through scholarship.nddc.gov.ng. No ever pay for place.\n\n1. Check only scholarship.nddc.gov.ng\n2. Ignore email wey ask you to pay\n3. You no sure? Check nddc.gov.ng\n\n✓ Confirm everything for nddc.gov.ng\n✕ Pay anybody for scholarship place\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go raise di quality of learning, STEMM sabi, and skills wey go give work” (APC Manifesto 2027–2031, page 42)\n\nConfirm everything for nddc.gov.ng.",
+     "sms": "NDDC: Scholarship email dey ask for money? Stop. Confirm everything for nddc.gov.ng.",
+     "announcer": "Abeg, listen well. Dis na public message about Niger Delta Development Commission.\nScholarship email dey ask for money? Stop.\nNDDC scholarship news dey come only through scholarship.nddc.gov.ng. No ever pay for place.\nSee wetin you go do.\nFirst, check only scholarship.nddc.gov.ng.\nNext, ignore email wey ask you to pay.\nDen, you no sure? Check nddc.gov.ng.\nNo do dis one: pay anybody for scholarship place.\nDo dis one: confirm everything for nddc.gov.ng.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go raise di quality of learning, STEMM sabi, and skills wey go give work\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Scholarship email dey ask for money? Stop.",
+     "body": "NDDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Imel ɗin tallafin karatu yana neman kuɗi? Tsaya.\n\nLabaran tallafin karatu na NDDC suna zuwa ta scholarship.nddc.gov.ng kaɗai. Kada ka taɓa biya don gurbi.\n\n1. Duba scholarship.nddc.gov.ng kaɗai\n2. Yi watsi da imel da ke neman ka biya\n3. Ba ka da tabbas? Duba nddc.gov.ng\n\n✕ Biyan kowa don gurbin tallafin karatu\n✓ Tabbatar da komai a nddc.gov.ng\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki” (Manufesto na APC 2027–2031, shafi na 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Tabbatar da komai a nddc.gov.ng.",
+     "whatsapp": "*Imel ɗin tallafin karatu yana neman kuɗi? Tsaya.*\nLabaran tallafin karatu na NDDC suna zuwa ta scholarship.nddc.gov.ng kaɗai. Kada ka taɓa biya don gurbi.\n\n1. Duba scholarship.nddc.gov.ng kaɗai\n2. Yi watsi da imel da ke neman ka biya\n3. Ba ka da tabbas? Duba nddc.gov.ng\n\n✓ Tabbatar da komai a nddc.gov.ng\n✕ Biyan kowa don gurbin tallafin karatu\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki” (Manufesto na APC 2027–2031, shafi na 42)\n\nTabbatar da komai a nddc.gov.ng.",
+     "sms": "NDDC: Imel ɗin tallafin karatu yana neman kuɗi? Tsaya. Tabbatar da komai a nddc.gov.ng.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Niger Delta Development Commission.\nImel ɗin tallafin karatu yana neman kuɗi? Tsaya.\nLabaran tallafin karatu na NDDC suna zuwa ta scholarship.nddc.gov.ng kaɗai. Kada ka taɓa biya don gurbi.\nGa abin da za ku yi.\nDa farko, duba scholarship.nddc.gov.ng kaɗai.\nSannan, yi watsi da imel da ke neman ka biya.\nBayan haka, ba ka da tabbas? Duba nddc.gov.ng.\nKada ku yi wannan: biyan kowa don gurbin tallafin karatu.\nKu yi wannan: tabbatar da komai a nddc.gov.ng.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Imel ɗin tallafin karatu yana neman kuɗi? Tsaya.",
+     "body": "NDDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Ímeèlì ẹ̀bùn ẹ̀kọ́ ń béèrè owó? Ẹ dúró.\n\nÌròyìn ẹ̀bùn ẹ̀kọ́ NDDC ń wá láti scholarship.nddc.gov.ng nìkan. Ẹ má ṣe sanwó fún àyè.\n\n1. Ẹ wo scholarship.nddc.gov.ng nìkan\n2. Ẹ ṣàìka ímeèlì tó ní kí ẹ sanwó sí\n3. Ẹ kò dá a lójú? Ẹ wo nddc.gov.ng\n\n✕ San owó fún ẹnikẹ́ni fún àyè ẹ̀bùn ẹ̀kọ́\n✓ Ẹ jẹ́rìí ohun gbogbo lórí nddc.gov.ng\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá” (Manifesto APC 2027–2031, ojú ìwé 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ jẹ́rìí ohun gbogbo lórí nddc.gov.ng.",
+     "whatsapp": "*Ímeèlì ẹ̀bùn ẹ̀kọ́ ń béèrè owó? Ẹ dúró.*\nÌròyìn ẹ̀bùn ẹ̀kọ́ NDDC ń wá láti scholarship.nddc.gov.ng nìkan. Ẹ má ṣe sanwó fún àyè.\n\n1. Ẹ wo scholarship.nddc.gov.ng nìkan\n2. Ẹ ṣàìka ímeèlì tó ní kí ẹ sanwó sí\n3. Ẹ kò dá a lójú? Ẹ wo nddc.gov.ng\n\n✓ Ẹ jẹ́rìí ohun gbogbo lórí nddc.gov.ng\n✕ San owó fún ẹnikẹ́ni fún àyè ẹ̀bùn ẹ̀kọ́\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá” (Manifesto APC 2027–2031, ojú ìwé 42)\n\nẸ jẹ́rìí ohun gbogbo lórí nddc.gov.ng.",
+     "sms": "NDDC: Ímeèlì ẹ̀bùn ẹ̀kọ́ ń béèrè owó? Ẹ dúró. Ẹ jẹ́rìí ohun gbogbo lórí nddc.gov.ng.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Niger Delta Development Commission nìyí.\nÍmeèlì ẹ̀bùn ẹ̀kọ́ ń béèrè owó? Ẹ dúró.\nÌròyìn ẹ̀bùn ẹ̀kọ́ NDDC ń wá láti scholarship.nddc.gov.ng nìkan. Ẹ má ṣe sanwó fún àyè.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ wo scholarship.nddc.gov.ng nìkan.\nLẹ́yìn náà, Ẹ ṣàìka ímeèlì tó ní kí ẹ sanwó sí.\nLẹ́yìn ìyẹn, Ẹ kò dá a lójú? Ẹ wo nddc.gov.ng.\nẸ má ṣe èyí: san owó fún ẹnikẹ́ni fún àyè ẹ̀bùn ẹ̀kọ́.\nẸ ṣe èyí: Ẹ jẹ́rìí ohun gbogbo lórí nddc.gov.ng.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Ímeèlì ẹ̀bùn ẹ̀kọ́ ń béèrè owó? Ẹ dúró.",
+     "body": "NDDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Email agụmakwụkwọ na-arịọ ego? Kwụsị.\n\nOzi agụmakwụkwọ NDDC na-abịa naanị site na scholarship.nddc.gov.ng. Akwụla ego maka ohere.\n\n1. Lelee naanị scholarship.nddc.gov.ng\n2. Leghara email na-arịọ gị ka ị kwụọ ụgwọ anya\n3. Ọ doghị gị anya? Lelee nddc.gov.ng\n\n✕ Ịkwụ onye ọ bụla ego maka ohere agụmakwụkwọ\n✓ Nyochaa ihe niile na nddc.gov.ng\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ” (Manifesto APC 2027–2031, peeji 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Nyochaa ihe niile na nddc.gov.ng.",
+     "whatsapp": "*Email agụmakwụkwọ na-arịọ ego? Kwụsị.*\nOzi agụmakwụkwọ NDDC na-abịa naanị site na scholarship.nddc.gov.ng. Akwụla ego maka ohere.\n\n1. Lelee naanị scholarship.nddc.gov.ng\n2. Leghara email na-arịọ gị ka ị kwụọ ụgwọ anya\n3. Ọ doghị gị anya? Lelee nddc.gov.ng\n\n✓ Nyochaa ihe niile na nddc.gov.ng\n✕ Ịkwụ onye ọ bụla ego maka ohere agụmakwụkwọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ” (Manifesto APC 2027–2031, peeji 42)\n\nNyochaa ihe niile na nddc.gov.ng.",
+     "sms": "NDDC: Email agụmakwụkwọ na-arịọ ego? Kwụsị. Nyochaa ihe niile na nddc.gov.ng.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Niger Delta Development Commission.\nEmail agụmakwụkwọ na-arịọ ego? Kwụsị.\nOzi agụmakwụkwọ NDDC na-abịa naanị site na scholarship.nddc.gov.ng. Akwụla ego maka ohere.\nNke a bụ ihe unu ga-eme.\nNke mbụ, lelee naanị scholarship.nddc.gov.ng.\nỌzọ, leghara email na-arịọ gị ka ị kwụọ ụgwọ anya.\nMgbe ahụ, Ọ doghị gị anya? Lelee nddc.gov.ng.\nEmela nke a: ịkwụ onye ọ bụla ego maka ohere agụmakwụkwọ.\nMee nke a: nyochaa ihe niile na nddc.gov.ng.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Email agụmakwụkwọ na-arịọ ego? Kwụsị.",
+     "body": "NDDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-NBTE-CHECK-ACCREDITED": {
+   "id": "C-NBTE-CHECK-ACCREDITED",
+   "slug": "nbte-check-accredited",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+    "page": 42,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Check the course before you buy the form.\n\nSee if the ND or HND course is accredited on nbte.gov.ng. Not listed? Do not apply.\n\n1. Find the school and course you want\n2. Check them on nbte.gov.ng\n3. Not listed? Do not apply\n\n✕ Buy a form for an unapproved programme\n✓ Check the NBTE directory first\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills” (APC Manifesto 2027–2031, page 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check the NBTE directory first.",
+     "whatsapp": "*Check the course before you buy the form.*\nSee if the ND or HND course is accredited on nbte.gov.ng. Not listed? Do not apply.\n\n1. Find the school and course you want\n2. Check them on nbte.gov.ng\n3. Not listed? Do not apply\n\n✓ Check the NBTE directory first\n✕ Buy a form for an unapproved programme\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills” (APC Manifesto 2027–2031, page 42)\n\nCheck the NBTE directory first.",
+     "sms": "NBTE: Check the course before you buy the form. Check the NBTE directory first.",
+     "announcer": "Attention, please. This is a public message about the National Board for Technical Education.\nCheck the course before you buy the form.\nSee if the ND or HND course is accredited on nbte.gov.ng. Not listed? Do not apply.\nHere is what to do.\nFirst, find the school and course you want.\nNext, check them on nbte.gov.ng.\nThen, not listed? Do not apply.\nDo not do this: buy a form for an unapproved programme.\nDo this: check the NBTE directory first.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Check the course before you buy the form.",
+     "body": "NBTE",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Check di course before you buy form.\n\nCheck if di ND or HND course get accreditation for nbte.gov.ng. E no dey list? No apply.\n\n1. Find di school and course wey you want\n2. Check dem for nbte.gov.ng\n3. E no dey list? No apply\n\n✕ Buy form for programme wey no get approval\n✓ Check NBTE list first\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go raise di quality of learning, STEMM sabi, and skills wey go give work” (APC Manifesto 2027–2031, page 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check NBTE list first.",
+     "whatsapp": "*Check di course before you buy form.*\nCheck if di ND or HND course get accreditation for nbte.gov.ng. E no dey list? No apply.\n\n1. Find di school and course wey you want\n2. Check dem for nbte.gov.ng\n3. E no dey list? No apply\n\n✓ Check NBTE list first\n✕ Buy form for programme wey no get approval\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go raise di quality of learning, STEMM sabi, and skills wey go give work” (APC Manifesto 2027–2031, page 42)\n\nCheck NBTE list first.",
+     "sms": "NBTE: Check di course before you buy form. Check NBTE list first.",
+     "announcer": "Abeg, listen well. Dis na public message about National Board for Technical Education.\nCheck di course before you buy form.\nCheck if di ND or HND course get accreditation for nbte.gov.ng. E no dey list? No apply.\nSee wetin you go do.\nFirst, find di school and course wey you want.\nNext, check dem for nbte.gov.ng.\nDen, E no dey list? No apply.\nNo do dis one: buy form for programme wey no get approval.\nDo dis one: check NBTE list first.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go raise di quality of learning, STEMM sabi, and skills wey go give work\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Check di course before you buy form.",
+     "body": "NBTE",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Duba kwas ɗin kafin ka sayi fom.\n\nDuba ko kwas ɗin ND ko HND yana da amincewa a nbte.gov.ng. Ba ya cikin jerin? Kada ka nema.\n\n1. Nemo makaranta da kwas ɗin da kake so\n2. Duba su a nbte.gov.ng\n3. Ba ya cikin jerin? Kada ka nema\n\n✕ Sayen fom don shirin da ba a amince da shi ba\n✓ Duba jerin NBTE da farko\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki” (Manufesto na APC 2027–2031, shafi na 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Duba jerin NBTE da farko.",
+     "whatsapp": "*Duba kwas ɗin kafin ka sayi fom.*\nDuba ko kwas ɗin ND ko HND yana da amincewa a nbte.gov.ng. Ba ya cikin jerin? Kada ka nema.\n\n1. Nemo makaranta da kwas ɗin da kake so\n2. Duba su a nbte.gov.ng\n3. Ba ya cikin jerin? Kada ka nema\n\n✓ Duba jerin NBTE da farko\n✕ Sayen fom don shirin da ba a amince da shi ba\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki” (Manufesto na APC 2027–2031, shafi na 42)\n\nDuba jerin NBTE da farko.",
+     "sms": "NBTE: Duba kwas ɗin kafin ka sayi fom. Duba jerin NBTE da farko.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da National Board for Technical Education.\nDuba kwas ɗin kafin ka sayi fom.\nDuba ko kwas ɗin ND ko HND yana da amincewa a nbte.gov.ng. Ba ya cikin jerin? Kada ka nema.\nGa abin da za ku yi.\nDa farko, nemo makaranta da kwas ɗin da kake so.\nSannan, duba su a nbte.gov.ng.\nBayan haka, ba ya cikin jerin? Kada ka nema.\nKada ku yi wannan: sayen fom don shirin da ba a amince da shi ba.\nKu yi wannan: duba jerin NBTE da farko.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu ɗaga ingancin koyo, ƙwarewa a STEMM, da dabarun da ke samar da aiki\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Duba kwas ɗin kafin ka sayi fom.",
+     "body": "NBTE",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Ẹ ṣàyẹ̀wò kọ́ọ̀sì kí ẹ tó ra fọ́ọ̀mù.\n\nẸ wò bóyá kọ́ọ̀sì ND tàbí HND ní ìfọwọ́sí lórí nbte.gov.ng. Kò sí lórí àkọsílẹ̀? Ẹ má ṣe forúkọ sílẹ̀.\n\n1. Ẹ wá ilé-ìwé àti kọ́ọ̀sì tí ẹ fẹ́\n2. Ẹ ṣàyẹ̀wò wọn lórí nbte.gov.ng\n3. Kò sí lórí àkọsílẹ̀? Ẹ má ṣe forúkọ sílẹ̀\n\n✕ Ra fọ́ọ̀mù fún ètò tí kò ní ìfọwọ́sí\n✓ Ẹ kọ́kọ́ wo àkọsílẹ̀ NBTE\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá” (Manifesto APC 2027–2031, ojú ìwé 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ kọ́kọ́ wo àkọsílẹ̀ NBTE.",
+     "whatsapp": "*Ẹ ṣàyẹ̀wò kọ́ọ̀sì kí ẹ tó ra fọ́ọ̀mù.*\nẸ wò bóyá kọ́ọ̀sì ND tàbí HND ní ìfọwọ́sí lórí nbte.gov.ng. Kò sí lórí àkọsílẹ̀? Ẹ má ṣe forúkọ sílẹ̀.\n\n1. Ẹ wá ilé-ìwé àti kọ́ọ̀sì tí ẹ fẹ́\n2. Ẹ ṣàyẹ̀wò wọn lórí nbte.gov.ng\n3. Kò sí lórí àkọsílẹ̀? Ẹ má ṣe forúkọ sílẹ̀\n\n✓ Ẹ kọ́kọ́ wo àkọsílẹ̀ NBTE\n✕ Ra fọ́ọ̀mù fún ètò tí kò ní ìfọwọ́sí\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá” (Manifesto APC 2027–2031, ojú ìwé 42)\n\nẸ kọ́kọ́ wo àkọsílẹ̀ NBTE.",
+     "sms": "NBTE: Ẹ ṣàyẹ̀wò kọ́ọ̀sì kí ẹ tó ra fọ́ọ̀mù. Ẹ kọ́kọ́ wo àkọsílẹ̀ NBTE.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa National Board for Technical Education nìyí.\nẸ ṣàyẹ̀wò kọ́ọ̀sì kí ẹ tó ra fọ́ọ̀mù.\nẸ wò bóyá kọ́ọ̀sì ND tàbí HND ní ìfọwọ́sí lórí nbte.gov.ng. Kò sí lórí àkọsílẹ̀? Ẹ má ṣe forúkọ sílẹ̀.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ wá ilé-ìwé àti kọ́ọ̀sì tí ẹ fẹ́.\nLẹ́yìn náà, Ẹ ṣàyẹ̀wò wọn lórí nbte.gov.ng.\nLẹ́yìn ìyẹn, kò sí lórí àkọsílẹ̀? Ẹ má ṣe forúkọ sílẹ̀.\nẸ má ṣe èyí: ra fọ́ọ̀mù fún ètò tí kò ní ìfọwọ́sí.\nẸ ṣe èyí: Ẹ kọ́kọ́ wo àkọsílẹ̀ NBTE.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó gbé ìpele ẹ̀kọ́ ga, ìmọ̀ STEMM, àti ọgbọ́n tí ó ń mú iṣẹ́ wá\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Ẹ ṣàyẹ̀wò kọ́ọ̀sì kí ẹ tó ra fọ́ọ̀mù.",
+     "body": "NBTE",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Lelee kọọsụ tupu ị zụta fọm.\n\nLelee ma kọọsụ ND ma ọ bụ HND nwere nkwado na nbte.gov.ng. Ọ nọghị na ndepụta? Etinyela akwụkwọ.\n\n1. Chọta ụlọ akwụkwọ na kọọsụ ị chọrọ\n2. Lelee ha na nbte.gov.ng\n3. Ọ nọghị na ndepụta? Etinyela akwụkwọ\n\n✕ Ịzụta fọm maka mmemme na-enweghị nkwado\n✓ Buru ụzọ lelee ndepụta NBTE\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ” (Manifesto APC 2027–2031, peeji 42)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Buru ụzọ lelee ndepụta NBTE.",
+     "whatsapp": "*Lelee kọọsụ tupu ị zụta fọm.*\nLelee ma kọọsụ ND ma ọ bụ HND nwere nkwado na nbte.gov.ng. Ọ nọghị na ndepụta? Etinyela akwụkwọ.\n\n1. Chọta ụlọ akwụkwọ na kọọsụ ị chọrọ\n2. Lelee ha na nbte.gov.ng\n3. Ọ nọghị na ndepụta? Etinyela akwụkwọ\n\n✓ Buru ụzọ lelee ndepụta NBTE\n✕ Ịzụta fọm maka mmemme na-enweghị nkwado\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ” (Manifesto APC 2027–2031, peeji 42)\n\nBuru ụzọ lelee ndepụta NBTE.",
+     "sms": "NBTE: Lelee kọọsụ tupu ị zụta fọm. Buru ụzọ lelee ndepụta NBTE.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara National Board for Technical Education.\nLelee kọọsụ tupu ị zụta fọm.\nLelee ma kọọsụ ND ma ọ bụ HND nwere nkwado na nbte.gov.ng. Ọ nọghị na ndepụta? Etinyela akwụkwọ.\nNke a bụ ihe unu ga-eme.\nNke mbụ, chọta ụlọ akwụkwọ na kọọsụ ị chọrọ.\nỌzọ, lelee ha na nbte.gov.ng.\nMgbe ahụ, Ọ nọghị na ndepụta? Etinyela akwụkwọ.\nEmela nke a: ịzụta fọm maka mmemme na-enweghị nkwado.\nMee nke a: buru ụzọ lelee ndepụta NBTE.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-ebuli ogo mmụta, nka STEMM, na nka ga-eme ka mmadụ nweta ọrụ\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Elevate Learning Quality, STEMM Mastery, And Employable Skills",
+     "page": 42,
+     "headline": "Lelee kọọsụ tupu ị zụta fọm.",
+     "body": "NBTE",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-NOUN-OFFICIAL-PORTAL": {
+   "id": "C-NOUN-OFFICIAL-PORTAL",
+   "slug": "noun-official-portal",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Guarantee School Access, Safety, And Educational Retention",
+    "page": 41,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "NOUN student? Pay only on the official portal.\n\nUse only nou.edu.ng for payments and school business. Ignore anyone who says they represent NOUN.\n\n1. Go to nou.edu.ng yourself\n2. Pay only on the official portal\n3. Ignore people who say they represent NOUN\n\n✕ Pay into anyone’s personal account\n✓ Type nou.edu.ng yourself\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Guarantee School Access, Safety, And Educational Retention” (APC Manifesto 2027–2031, page 41)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Type nou.edu.ng yourself.",
+     "whatsapp": "*NOUN student? Pay only on the official portal.*\nUse only nou.edu.ng for payments and school business. Ignore anyone who says they represent NOUN.\n\n1. Go to nou.edu.ng yourself\n2. Pay only on the official portal\n3. Ignore people who say they represent NOUN\n\n✓ Type nou.edu.ng yourself\n✕ Pay into anyone’s personal account\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Guarantee School Access, Safety, And Educational Retention” (APC Manifesto 2027–2031, page 41)\n\nType nou.edu.ng yourself.",
+     "sms": "NOUN: NOUN student? Pay only on the official portal. Type nou.edu.ng yourself.",
+     "announcer": "Attention, please. This is a public message about the National Open University of Nigeria.\nNOUN student? Pay only on the official portal.\nUse only nou.edu.ng for payments and school business. Ignore anyone who says they represent NOUN.\nHere is what to do.\nFirst, go to nou.edu.ng yourself.\nNext, pay only on the official portal.\nThen, ignore people who say they represent NOUN.\nDo not do this: pay into anyone’s personal account.\nDo this: type nou.edu.ng yourself.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Guarantee School Access, Safety, And Educational Retention\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Guarantee School Access, Safety, And Educational Retention",
+     "page": 41,
+     "headline": "NOUN student? Pay only on the official portal.",
+     "body": "NOUN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "NOUN student? Pay only for di official portal.\n\nUse only nou.edu.ng for payment and school matter. Ignore anybody wey talk say e represent NOUN.\n\n1. Type nou.edu.ng by yourself\n2. Pay only for di official portal\n3. Ignore people wey talk say dem represent NOUN\n\n✕ Pay money enter person account\n✓ Type nou.edu.ng by yourself\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go make sure say every pikin fit enter school, dey safe for school, and no drop out” (APC Manifesto 2027–2031, page 41)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Type nou.edu.ng by yourself.",
+     "whatsapp": "*NOUN student? Pay only for di official portal.*\nUse only nou.edu.ng for payment and school matter. Ignore anybody wey talk say e represent NOUN.\n\n1. Type nou.edu.ng by yourself\n2. Pay only for di official portal\n3. Ignore people wey talk say dem represent NOUN\n\n✓ Type nou.edu.ng by yourself\n✕ Pay money enter person account\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go make sure say every pikin fit enter school, dey safe for school, and no drop out” (APC Manifesto 2027–2031, page 41)\n\nType nou.edu.ng by yourself.",
+     "sms": "NOUN: NOUN student? Pay only for di official portal. Type nou.edu.ng by yourself.",
+     "announcer": "Abeg, listen well. Dis na public message about National Open University of Nigeria.\nNOUN student? Pay only for di official portal.\nUse only nou.edu.ng for payment and school matter. Ignore anybody wey talk say e represent NOUN.\nSee wetin you go do.\nFirst, type nou.edu.ng by yourself.\nNext, pay only for di official portal.\nDen, ignore people wey talk say dem represent NOUN.\nNo do dis one: pay money enter person account.\nDo dis one: type nou.edu.ng by yourself.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go make sure say every pikin fit enter school, dey safe for school, and no drop out\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Guarantee School Access, Safety, And Educational Retention",
+     "page": 41,
+     "headline": "NOUN student? Pay only for di official portal.",
+     "body": "NOUN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Ɗalibin NOUN? Biya a shafin hukuma kaɗai.\n\nYi amfani da nou.edu.ng kaɗai don biyan kuɗi da harkokin makaranta. Yi watsi da duk wanda ya ce yana wakiltar NOUN.\n\n1. Rubuta nou.edu.ng da kanka\n2. Biya a shafin hukuma kaɗai\n3. Yi watsi da masu cewa suna wakiltar NOUN\n\n✕ Biyan kuɗi zuwa asusun wani\n✓ Rubuta nou.edu.ng da kanka\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu tabbatar da samun damar zuwa makaranta, tsaro, da ci gaba da karatu” (Manufesto na APC 2027–2031, shafi na 41)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Rubuta nou.edu.ng da kanka.",
+     "whatsapp": "*Ɗalibin NOUN? Biya a shafin hukuma kaɗai.*\nYi amfani da nou.edu.ng kaɗai don biyan kuɗi da harkokin makaranta. Yi watsi da duk wanda ya ce yana wakiltar NOUN.\n\n1. Rubuta nou.edu.ng da kanka\n2. Biya a shafin hukuma kaɗai\n3. Yi watsi da masu cewa suna wakiltar NOUN\n\n✓ Rubuta nou.edu.ng da kanka\n✕ Biyan kuɗi zuwa asusun wani\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu tabbatar da samun damar zuwa makaranta, tsaro, da ci gaba da karatu” (Manufesto na APC 2027–2031, shafi na 41)\n\nRubuta nou.edu.ng da kanka.",
+     "sms": "NOUN: Ɗalibin NOUN? Biya a shafin hukuma kaɗai. Rubuta nou.edu.ng da kanka.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da National Open University of Nigeria.\nƊalibin NOUN? Biya a shafin hukuma kaɗai.\nYi amfani da nou.edu.ng kaɗai don biyan kuɗi da harkokin makaranta. Yi watsi da duk wanda ya ce yana wakiltar NOUN.\nGa abin da za ku yi.\nDa farko, rubuta nou.edu.ng da kanka.\nSannan, biya a shafin hukuma kaɗai.\nBayan haka, yi watsi da masu cewa suna wakiltar NOUN.\nKada ku yi wannan: biyan kuɗi zuwa asusun wani.\nKu yi wannan: rubuta nou.edu.ng da kanka.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu tabbatar da samun damar zuwa makaranta, tsaro, da ci gaba da karatu\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Guarantee School Access, Safety, And Educational Retention",
+     "page": 41,
+     "headline": "Ɗalibin NOUN? Biya a shafin hukuma kaɗai.",
+     "body": "NOUN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Akẹ́kọ̀ọ́ NOUN? Ẹ sanwó lórí ojú-òpó ìjọba nìkan.\n\nẸ lo nou.edu.ng nìkan fún ìsanwó àti ọ̀rọ̀ ilé-ìwé. Ẹ ṣàìka ẹnikẹ́ni tó sọ pé òun ń ṣojú NOUN sí.\n\n1. Ẹ tẹ nou.edu.ng fúnra yín\n2. Ẹ sanwó lórí ojú-òpó ìjọba nìkan\n3. Ẹ ṣàìka àwọn tó sọ pé àwọn ń ṣojú NOUN sí\n\n✕ San owó sínú àkáǹtì ẹnikẹ́ni\n✓ Ẹ tẹ nou.edu.ng fúnra yín\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó rí i dájú pé gbogbo ọmọ lè lọ sí ilé-ìwé, kí wọ́n wà láìléwu, kí wọ́n sì máa bá ẹ̀kọ́ lọ” (Manifesto APC 2027–2031, ojú ìwé 41)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ tẹ nou.edu.ng fúnra yín.",
+     "whatsapp": "*Akẹ́kọ̀ọ́ NOUN? Ẹ sanwó lórí ojú-òpó ìjọba nìkan.*\nẸ lo nou.edu.ng nìkan fún ìsanwó àti ọ̀rọ̀ ilé-ìwé. Ẹ ṣàìka ẹnikẹ́ni tó sọ pé òun ń ṣojú NOUN sí.\n\n1. Ẹ tẹ nou.edu.ng fúnra yín\n2. Ẹ sanwó lórí ojú-òpó ìjọba nìkan\n3. Ẹ ṣàìka àwọn tó sọ pé àwọn ń ṣojú NOUN sí\n\n✓ Ẹ tẹ nou.edu.ng fúnra yín\n✕ San owó sínú àkáǹtì ẹnikẹ́ni\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó rí i dájú pé gbogbo ọmọ lè lọ sí ilé-ìwé, kí wọ́n wà láìléwu, kí wọ́n sì máa bá ẹ̀kọ́ lọ” (Manifesto APC 2027–2031, ojú ìwé 41)\n\nẸ tẹ nou.edu.ng fúnra yín.",
+     "sms": "NOUN: Akẹ́kọ̀ọ́ NOUN? Ẹ sanwó lórí ojú-òpó ìjọba nìkan. Ẹ tẹ nou.edu.ng fúnra yín.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa National Open University of Nigeria nìyí.\nAkẹ́kọ̀ọ́ NOUN? Ẹ sanwó lórí ojú-òpó ìjọba nìkan.\nẸ lo nou.edu.ng nìkan fún ìsanwó àti ọ̀rọ̀ ilé-ìwé. Ẹ ṣàìka ẹnikẹ́ni tó sọ pé òun ń ṣojú NOUN sí.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ tẹ nou.edu.ng fúnra yín.\nLẹ́yìn náà, Ẹ sanwó lórí ojú-òpó ìjọba nìkan.\nLẹ́yìn ìyẹn, Ẹ ṣàìka àwọn tó sọ pé àwọn ń ṣojú NOUN sí.\nẸ má ṣe èyí: san owó sínú àkáǹtì ẹnikẹ́ni.\nẸ ṣe èyí: Ẹ tẹ nou.edu.ng fúnra yín.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó rí i dájú pé gbogbo ọmọ lè lọ sí ilé-ìwé, kí wọ́n wà láìléwu, kí wọ́n sì máa bá ẹ̀kọ́ lọ\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Guarantee School Access, Safety, And Educational Retention",
+     "page": 41,
+     "headline": "Akẹ́kọ̀ọ́ NOUN? Ẹ sanwó lórí ojú-òpó ìjọba nìkan.",
+     "body": "NOUN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Nwa akwụkwọ NOUN? Kwụọ ụgwọ naanị na portal gọọmentị.\n\nJiri naanị nou.edu.ng maka ịkwụ ụgwọ na ihe gbasara ụlọ akwụkwọ. Leghara onye ọ bụla kwuru na ọ na-anọchite NOUN anya.\n\n1. Pịnye nou.edu.ng n’onwe gị\n2. Kwụọ ụgwọ naanị na portal gọọmentị\n3. Leghara ndị kwuru na ha na-anọchite NOUN anya\n\n✕ Ịkwụ ego n’akaụntụ onye ọzọ\n✓ Pịnye nou.edu.ng n’onwe gị\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ahụ na ụmụaka na-enweta ụlọ akwụkwọ, nchekwa, ma nọgide na mmụta” (Manifesto APC 2027–2031, peeji 41)",
+     "tags": "#PublicService #Nigeria #Education",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Pịnye nou.edu.ng n’onwe gị.",
+     "whatsapp": "*Nwa akwụkwọ NOUN? Kwụọ ụgwọ naanị na portal gọọmentị.*\nJiri naanị nou.edu.ng maka ịkwụ ụgwọ na ihe gbasara ụlọ akwụkwọ. Leghara onye ọ bụla kwuru na ọ na-anọchite NOUN anya.\n\n1. Pịnye nou.edu.ng n’onwe gị\n2. Kwụọ ụgwọ naanị na portal gọọmentị\n3. Leghara ndị kwuru na ha na-anọchite NOUN anya\n\n✓ Pịnye nou.edu.ng n’onwe gị\n✕ Ịkwụ ego n’akaụntụ onye ọzọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ahụ na ụmụaka na-enweta ụlọ akwụkwọ, nchekwa, ma nọgide na mmụta” (Manifesto APC 2027–2031, peeji 41)\n\nPịnye nou.edu.ng n’onwe gị.",
+     "sms": "NOUN: Nwa akwụkwọ NOUN? Kwụọ ụgwọ naanị na portal gọọmentị. Pịnye nou.edu.ng n’onwe gị.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara National Open University of Nigeria.\nNwa akwụkwọ NOUN? Kwụọ ụgwọ naanị na portal gọọmentị.\nJiri naanị nou.edu.ng maka ịkwụ ụgwọ na ihe gbasara ụlọ akwụkwọ. Leghara onye ọ bụla kwuru na ọ na-anọchite NOUN anya.\nNke a bụ ihe unu ga-eme.\nNke mbụ, pịnye nou.edu.ng n’onwe gị.\nỌzọ, kwụọ ụgwọ naanị na portal gọọmentị.\nMgbe ahụ, leghara ndị kwuru na ha na-anọchite NOUN anya.\nEmela nke a: ịkwụ ego n’akaụntụ onye ọzọ.\nMee nke a: pịnye nou.edu.ng n’onwe gị.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-ahụ na ụmụaka na-enweta ụlọ akwụkwọ, nchekwa, ma nọgide na mmụta\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Guarantee School Access, Safety, And Educational Retention",
+     "page": 41,
+     "headline": "Nwa akwụkwọ NOUN? Kwụọ ụgwọ naanị na portal gọọmentị.",
+     "body": "NOUN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-PICNG-CERTIFIED-ONLY": {
+   "id": "C-PICNG-CERTIFIED-ONLY",
+   "slug": "picng-certified-only",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Deliver the Power Nigerian Production Needs",
+    "page": 73,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Going CNG? Convert only at an accredited centre.\n\nFind one on pci.gov.ng. Ask for certified kits and cylinders, never home-made.\n\n1. Find an accredited centre on pci.gov.ng\n2. Ask for certified kits and cylinders\n3. Never accept a home-made cylinder\n\n✕ Use a road-side converter\n✓ Check the centre on the official list\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Deliver the Power Nigerian Production Needs” (APC Manifesto 2027–2031, page 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check the centre on the official list.",
+     "whatsapp": "*Going CNG? Convert only at an accredited centre.*\nFind one on pci.gov.ng. Ask for certified kits and cylinders, never home-made.\n\n1. Find an accredited centre on pci.gov.ng\n2. Ask for certified kits and cylinders\n3. Never accept a home-made cylinder\n\n✓ Check the centre on the official list\n✕ Use a road-side converter\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Deliver the Power Nigerian Production Needs” (APC Manifesto 2027–2031, page 73)\n\nCheck the centre on the official list.",
+     "sms": "Pi-CNG & EV: Going CNG? Convert only at an accredited centre. Check the centre on the official list.",
+     "announcer": "Attention, please. This is a public message about the Presidential Initiative on Compressed Natural Gas and Electric Vehicles.\nGoing CNG? Convert only at an accredited centre.\nFind one on pci.gov.ng. Ask for certified kits and cylinders, never home-made.\nHere is what to do.\nFirst, find an accredited centre on pci.gov.ng.\nNext, ask for certified kits and cylinders.\nThen, never accept a home-made cylinder.\nDo not do this: use a road-side converter.\nDo this: check the centre on the official list.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Deliver the Power Nigerian Production Needs\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Going CNG? Convert only at an accredited centre.",
+     "body": "Pi-CNG & EV",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "You wan use CNG? Convert only for accredited centre.\n\nFind one for pci.gov.ng. Ask for certified kit and cylinder, no be home-made one.\n\n1. Find accredited centre for pci.gov.ng\n2. Ask for certified kit and cylinder\n3. No ever gree for home-made cylinder\n\n✕ Use road-side converter\n✓ Check di centre for di official list\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go deliver di power wey Nigerian production need” (APC Manifesto 2027–2031, page 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check di centre for di official list.",
+     "whatsapp": "*You wan use CNG? Convert only for accredited centre.*\nFind one for pci.gov.ng. Ask for certified kit and cylinder, no be home-made one.\n\n1. Find accredited centre for pci.gov.ng\n2. Ask for certified kit and cylinder\n3. No ever gree for home-made cylinder\n\n✓ Check di centre for di official list\n✕ Use road-side converter\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go deliver di power wey Nigerian production need” (APC Manifesto 2027–2031, page 73)\n\nCheck di centre for di official list.",
+     "sms": "Pi-CNG & EV: You wan use CNG? Convert only for accredited centre. Check di centre for di official list.",
+     "announcer": "Abeg, listen well. Dis na public message about Presidential Initiative on Compressed Natural Gas and Electric Vehicles.\nYou wan use CNG? Convert only for accredited centre.\nFind one for pci.gov.ng. Ask for certified kit and cylinder, no be home-made one.\nSee wetin you go do.\nFirst, find accredited centre for pci.gov.ng.\nNext, ask for certified kit and cylinder.\nDen, no ever gree for home-made cylinder.\nNo do dis one: use road-side converter.\nDo dis one: check di centre for di official list.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go deliver di power wey Nigerian production need\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "You wan use CNG? Convert only for accredited centre.",
+     "body": "Pi-CNG & EV",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Za ka koma CNG? Yi canji a cibiya mai amincewa kaɗai.\n\nNemo ɗaya a pci.gov.ng. Nemi kayan aiki da silinda masu takardar shaida, ba na gida ba.\n\n1. Nemo cibiya mai amincewa a pci.gov.ng\n2. Nemi kayan aiki da silinda masu takardar shaida\n3. Kada ka taɓa karɓar silinda na gida\n\n✕ Amfani da mai canji a bakin hanya\n✓ Duba cibiyar a jerin hukuma\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu samar da wutar lantarkin da samar da kayayyaki a Najeriya ke buƙata” (Manufesto na APC 2027–2031, shafi na 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Duba cibiyar a jerin hukuma.",
+     "whatsapp": "*Za ka koma CNG? Yi canji a cibiya mai amincewa kaɗai.*\nNemo ɗaya a pci.gov.ng. Nemi kayan aiki da silinda masu takardar shaida, ba na gida ba.\n\n1. Nemo cibiya mai amincewa a pci.gov.ng\n2. Nemi kayan aiki da silinda masu takardar shaida\n3. Kada ka taɓa karɓar silinda na gida\n\n✓ Duba cibiyar a jerin hukuma\n✕ Amfani da mai canji a bakin hanya\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu samar da wutar lantarkin da samar da kayayyaki a Najeriya ke buƙata” (Manufesto na APC 2027–2031, shafi na 73)\n\nDuba cibiyar a jerin hukuma.",
+     "sms": "Pi-CNG & EV: Za ka koma CNG? Yi canji a cibiya mai amincewa kaɗai. Duba cibiyar a jerin hukuma.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Presidential Initiative on Compressed Natural Gas and Electric Vehicles.\nZa ka koma CNG? Yi canji a cibiya mai amincewa kaɗai.\nNemo ɗaya a pci.gov.ng. Nemi kayan aiki da silinda masu takardar shaida, ba na gida ba.\nGa abin da za ku yi.\nDa farko, nemo cibiya mai amincewa a pci.gov.ng.\nSannan, nemi kayan aiki da silinda masu takardar shaida.\nBayan haka, kada ka taɓa karɓar silinda na gida.\nKada ku yi wannan: amfani da mai canji a bakin hanya.\nKu yi wannan: duba cibiyar a jerin hukuma.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu samar da wutar lantarkin da samar da kayayyaki a Najeriya ke buƙata\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Za ka koma CNG? Yi canji a cibiya mai amincewa kaɗai.",
+     "body": "Pi-CNG & EV",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Ẹ fẹ́ lo CNG? Ẹ yí i padà ní ibùdó tí a fọwọ́ sí nìkan.\n\nẸ wá ọ̀kan lórí pci.gov.ng. Ẹ béèrè kíìtì àti sílíńdà tó ní ìwé-ẹ̀rí, kì í ṣe ti ilé.\n\n1. Ẹ wá ibùdó tí a fọwọ́ sí lórí pci.gov.ng\n2. Ẹ béèrè kíìtì àti sílíńdà tó ní ìwé-ẹ̀rí\n3. Ẹ má gba sílíńdà tí a ṣe nílé\n\n✕ Lo olùyípadà ẹ̀gbẹ́ ọ̀nà\n✓ Ẹ ṣàyẹ̀wò ibùdó náà lórí àkọsílẹ̀ ìjọba\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó pèsè iná mànàmáná tí iṣẹ́ ìṣẹ̀dá ní Nàìjíríà nílò” (Manifesto APC 2027–2031, ojú ìwé 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ ṣàyẹ̀wò ibùdó náà lórí àkọsílẹ̀ ìjọba.",
+     "whatsapp": "*Ẹ fẹ́ lo CNG? Ẹ yí i padà ní ibùdó tí a fọwọ́ sí nìkan.*\nẸ wá ọ̀kan lórí pci.gov.ng. Ẹ béèrè kíìtì àti sílíńdà tó ní ìwé-ẹ̀rí, kì í ṣe ti ilé.\n\n1. Ẹ wá ibùdó tí a fọwọ́ sí lórí pci.gov.ng\n2. Ẹ béèrè kíìtì àti sílíńdà tó ní ìwé-ẹ̀rí\n3. Ẹ má gba sílíńdà tí a ṣe nílé\n\n✓ Ẹ ṣàyẹ̀wò ibùdó náà lórí àkọsílẹ̀ ìjọba\n✕ Lo olùyípadà ẹ̀gbẹ́ ọ̀nà\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó pèsè iná mànàmáná tí iṣẹ́ ìṣẹ̀dá ní Nàìjíríà nílò” (Manifesto APC 2027–2031, ojú ìwé 73)\n\nẸ ṣàyẹ̀wò ibùdó náà lórí àkọsílẹ̀ ìjọba.",
+     "sms": "Pi-CNG & EV: Ẹ fẹ́ lo CNG? Ẹ yí i padà ní ibùdó tí a fọwọ́ sí nìkan. Ẹ ṣàyẹ̀wò ibùdó náà lórí àkọsílẹ̀ ìjọba.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Presidential Initiative on Compressed Natural Gas and Electric Vehicles nìyí.\nẸ fẹ́ lo CNG? Ẹ yí i padà ní ibùdó tí a fọwọ́ sí nìkan.\nẸ wá ọ̀kan lórí pci.gov.ng. Ẹ béèrè kíìtì àti sílíńdà tó ní ìwé-ẹ̀rí, kì í ṣe ti ilé.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ wá ibùdó tí a fọwọ́ sí lórí pci.gov.ng.\nLẹ́yìn náà, Ẹ béèrè kíìtì àti sílíńdà tó ní ìwé-ẹ̀rí.\nLẹ́yìn ìyẹn, Ẹ má gba sílíńdà tí a ṣe nílé.\nẸ má ṣe èyí: lo olùyípadà ẹ̀gbẹ́ ọ̀nà.\nẸ ṣe èyí: Ẹ ṣàyẹ̀wò ibùdó náà lórí àkọsílẹ̀ ìjọba.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó pèsè iná mànàmáná tí iṣẹ́ ìṣẹ̀dá ní Nàìjíríà nílò\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Ẹ fẹ́ lo CNG? Ẹ yí i padà ní ibùdó tí a fọwọ́ sí nìkan.",
+     "body": "Pi-CNG & EV",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Ị na-agbanwe gaa CNG? Gbanwee naanị n’ebe nwere nkwado.\n\nChọta otu na pci.gov.ng. Rịọ kit na cylinder nwere asambodo, ọ bụghị nke a rụrụ n’ụlọ.\n\n1. Chọta ebe nwere nkwado na pci.gov.ng\n2. Rịọ kit na cylinder nwere asambodo\n3. Anabatala cylinder a rụrụ n’ụlọ\n\n✕ Iji onye ngbanwe n’akụkụ ụzọ\n✓ Lelee ebe ahụ na ndepụta gọọmentị\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-enye ọkụ eletrik mmepụta ihe na Naịjirịa chọrọ” (Manifesto APC 2027–2031, peeji 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Lelee ebe ahụ na ndepụta gọọmentị.",
+     "whatsapp": "*Ị na-agbanwe gaa CNG? Gbanwee naanị n’ebe nwere nkwado.*\nChọta otu na pci.gov.ng. Rịọ kit na cylinder nwere asambodo, ọ bụghị nke a rụrụ n’ụlọ.\n\n1. Chọta ebe nwere nkwado na pci.gov.ng\n2. Rịọ kit na cylinder nwere asambodo\n3. Anabatala cylinder a rụrụ n’ụlọ\n\n✓ Lelee ebe ahụ na ndepụta gọọmentị\n✕ Iji onye ngbanwe n’akụkụ ụzọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-enye ọkụ eletrik mmepụta ihe na Naịjirịa chọrọ” (Manifesto APC 2027–2031, peeji 73)\n\nLelee ebe ahụ na ndepụta gọọmentị.",
+     "sms": "Pi-CNG & EV: Ị na-agbanwe gaa CNG? Gbanwee naanị n’ebe nwere nkwado. Lelee ebe ahụ na ndepụta gọọmentị.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Presidential Initiative on Compressed Natural Gas and Electric Vehicles.\nỊ na-agbanwe gaa CNG? Gbanwee naanị n’ebe nwere nkwado.\nChọta otu na pci.gov.ng. Rịọ kit na cylinder nwere asambodo, ọ bụghị nke a rụrụ n’ụlọ.\nNke a bụ ihe unu ga-eme.\nNke mbụ, chọta ebe nwere nkwado na pci.gov.ng.\nỌzọ, rịọ kit na cylinder nwere asambodo.\nMgbe ahụ, anabatala cylinder a rụrụ n’ụlọ.\nEmela nke a: iji onye ngbanwe n’akụkụ ụzọ.\nMee nke a: lelee ebe ahụ na ndepụta gọọmentị.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-enye ọkụ eletrik mmepụta ihe na Naịjirịa chọrọ\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Ị na-agbanwe gaa CNG? Gbanwee naanị n’ebe nwere nkwado.",
+     "body": "Pi-CNG & EV",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-NERC-BILL-COMPLAINT": {
+   "id": "C-NERC-BILL-COMPLAINT",
+   "slug": "nerc-bill-complaint",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Deliver the Power Nigerian Production Needs",
+    "page": 73,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Light bill looks wrong? Complain to your DisCo.\n\nThey must reply within 15 working days. Not fixed? Take it to the NERC Forum Office.\n\n1. Write to your DisCo and keep the reference\n2. Wait up to 15 working days\n3. Not fixed? Take it to the NERC Forum Office\n\n✕ Stop paying without a complaint\n✓ Keep your complaint reference\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Deliver the Power Nigerian Production Needs” (APC Manifesto 2027–2031, page 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Keep your complaint reference.",
+     "whatsapp": "*Light bill looks wrong? Complain to your DisCo.*\nThey must reply within 15 working days. Not fixed? Take it to the NERC Forum Office.\n\n1. Write to your DisCo and keep the reference\n2. Wait up to 15 working days\n3. Not fixed? Take it to the NERC Forum Office\n\n✓ Keep your complaint reference\n✕ Stop paying without a complaint\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Deliver the Power Nigerian Production Needs” (APC Manifesto 2027–2031, page 73)\n\nKeep your complaint reference.",
+     "sms": "NERC: Light bill looks wrong? Complain to your DisCo. Keep your complaint reference.",
+     "announcer": "Attention, please. This is a public message about the Nigerian Electricity Regulatory Commission.\nLight bill looks wrong? Complain to your DisCo.\nThey must reply within 15 working days. Not fixed? Take it to the NERC Forum Office.\nHere is what to do.\nFirst, write to your DisCo and keep the reference.\nNext, wait up to 15 working days.\nThen, not fixed? Take it to the NERC Forum Office.\nDo not do this: stop paying without a complaint.\nDo this: keep your complaint reference.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Deliver the Power Nigerian Production Needs\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Light bill looks wrong? Complain to your DisCo.",
+     "body": "NERC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Light bill no correct? Complain to your DisCo.\n\nDem must answer within 15 working days. E no fix? Carry am go NERC Forum Office.\n\n1. Write your DisCo and keep di reference\n2. Wait reach 15 working days\n3. E no fix? Carry am go NERC Forum Office\n\n✕ Stop to pay without complaint\n✓ Keep your complaint reference\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go deliver di power wey Nigerian production need” (APC Manifesto 2027–2031, page 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Keep your complaint reference.",
+     "whatsapp": "*Light bill no correct? Complain to your DisCo.*\nDem must answer within 15 working days. E no fix? Carry am go NERC Forum Office.\n\n1. Write your DisCo and keep di reference\n2. Wait reach 15 working days\n3. E no fix? Carry am go NERC Forum Office\n\n✓ Keep your complaint reference\n✕ Stop to pay without complaint\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go deliver di power wey Nigerian production need” (APC Manifesto 2027–2031, page 73)\n\nKeep your complaint reference.",
+     "sms": "NERC: Light bill no correct? Complain to your DisCo. Keep your complaint reference.",
+     "announcer": "Abeg, listen well. Dis na public message about Nigerian Electricity Regulatory Commission.\nLight bill no correct? Complain to your DisCo.\nDem must answer within 15 working days. E no fix? Carry am go NERC Forum Office.\nSee wetin you go do.\nFirst, write your DisCo and keep di reference.\nNext, wait reach 15 working days.\nDen, E no fix? Carry am go NERC Forum Office.\nNo do dis one: stop to pay without complaint.\nDo dis one: keep your complaint reference.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go deliver di power wey Nigerian production need\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Light bill no correct? Complain to your DisCo.",
+     "body": "NERC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Lissafin wutar lantarki ba daidai ba? Kai ƙara ga DisCo ɗinka.\n\nDole su amsa cikin kwanakin aiki 15. Ba a gyara ba? Kai shi Ofishin Dandalin NERC.\n\n1. Rubuta wa DisCo ɗinka ka riƙe lambar ƙara\n2. Jira har zuwa kwanakin aiki 15\n3. Ba a gyara ba? Kai shi Ofishin Dandalin NERC\n\n✕ Daina biya ba tare da ƙara ba\n✓ Riƙe lambar ƙararka\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu samar da wutar lantarkin da samar da kayayyaki a Najeriya ke buƙata” (Manufesto na APC 2027–2031, shafi na 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Riƙe lambar ƙararka.",
+     "whatsapp": "*Lissafin wutar lantarki ba daidai ba? Kai ƙara ga DisCo ɗinka.*\nDole su amsa cikin kwanakin aiki 15. Ba a gyara ba? Kai shi Ofishin Dandalin NERC.\n\n1. Rubuta wa DisCo ɗinka ka riƙe lambar ƙara\n2. Jira har zuwa kwanakin aiki 15\n3. Ba a gyara ba? Kai shi Ofishin Dandalin NERC\n\n✓ Riƙe lambar ƙararka\n✕ Daina biya ba tare da ƙara ba\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu samar da wutar lantarkin da samar da kayayyaki a Najeriya ke buƙata” (Manufesto na APC 2027–2031, shafi na 73)\n\nRiƙe lambar ƙararka.",
+     "sms": "NERC: Lissafin wutar lantarki ba daidai ba? Kai ƙara ga DisCo ɗinka. Riƙe lambar ƙararka.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Nigerian Electricity Regulatory Commission.\nLissafin wutar lantarki ba daidai ba? Kai ƙara ga DisCo ɗinka.\nDole su amsa cikin kwanakin aiki 15. Ba a gyara ba? Kai shi Ofishin Dandalin NERC.\nGa abin da za ku yi.\nDa farko, rubuta wa DisCo ɗinka ka riƙe lambar ƙara.\nSannan, jira har zuwa kwanakin aiki 15.\nBayan haka, ba a gyara ba? Kai shi Ofishin Dandalin NERC.\nKada ku yi wannan: daina biya ba tare da ƙara ba.\nKu yi wannan: riƙe lambar ƙararka.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu samar da wutar lantarkin da samar da kayayyaki a Najeriya ke buƙata\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Lissafin wutar lantarki ba daidai ba? Kai ƙara ga DisCo ɗinka.",
+     "body": "NERC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Owó iná mànàmáná kò tọ̀nà? Ẹ fi ẹjọ́ sùn DisCo yín.\n\nWọ́n gbọ́dọ̀ dáhùn láàrin ọjọ́ iṣẹ́ 15. Kò yanjú? Ẹ gbé e lọ sí Ọ́fíìsì Forum NERC.\n\n1. Ẹ kọ̀wé sí DisCo yín kí ẹ pa nọ́mbà ìtọ́kasí mọ́\n2. Ẹ dúró títí di ọjọ́ iṣẹ́ 15\n3. Kò yanjú? Ẹ gbé e lọ sí Ọ́fíìsì Forum NERC\n\n✕ Dáwọ́ ìsanwó dúró láìfi ẹjọ́ sùn\n✓ Ẹ pa nọ́mbà ìtọ́kasí ẹjọ́ yín mọ́\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó pèsè iná mànàmáná tí iṣẹ́ ìṣẹ̀dá ní Nàìjíríà nílò” (Manifesto APC 2027–2031, ojú ìwé 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ pa nọ́mbà ìtọ́kasí ẹjọ́ yín mọ́.",
+     "whatsapp": "*Owó iná mànàmáná kò tọ̀nà? Ẹ fi ẹjọ́ sùn DisCo yín.*\nWọ́n gbọ́dọ̀ dáhùn láàrin ọjọ́ iṣẹ́ 15. Kò yanjú? Ẹ gbé e lọ sí Ọ́fíìsì Forum NERC.\n\n1. Ẹ kọ̀wé sí DisCo yín kí ẹ pa nọ́mbà ìtọ́kasí mọ́\n2. Ẹ dúró títí di ọjọ́ iṣẹ́ 15\n3. Kò yanjú? Ẹ gbé e lọ sí Ọ́fíìsì Forum NERC\n\n✓ Ẹ pa nọ́mbà ìtọ́kasí ẹjọ́ yín mọ́\n✕ Dáwọ́ ìsanwó dúró láìfi ẹjọ́ sùn\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó pèsè iná mànàmáná tí iṣẹ́ ìṣẹ̀dá ní Nàìjíríà nílò” (Manifesto APC 2027–2031, ojú ìwé 73)\n\nẸ pa nọ́mbà ìtọ́kasí ẹjọ́ yín mọ́.",
+     "sms": "NERC: Owó iná mànàmáná kò tọ̀nà? Ẹ fi ẹjọ́ sùn DisCo yín. Ẹ pa nọ́mbà ìtọ́kasí ẹjọ́ yín mọ́.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Nigerian Electricity Regulatory Commission nìyí.\nOwó iná mànàmáná kò tọ̀nà? Ẹ fi ẹjọ́ sùn DisCo yín.\nWọ́n gbọ́dọ̀ dáhùn láàrin ọjọ́ iṣẹ́ 15. Kò yanjú? Ẹ gbé e lọ sí Ọ́fíìsì Forum NERC.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ kọ̀wé sí DisCo yín kí ẹ pa nọ́mbà ìtọ́kasí mọ́.\nLẹ́yìn náà, Ẹ dúró títí di ọjọ́ iṣẹ́ 15.\nLẹ́yìn ìyẹn, kò yanjú? Ẹ gbé e lọ sí Ọ́fíìsì Forum NERC.\nẸ má ṣe èyí: dáwọ́ ìsanwó dúró láìfi ẹjọ́ sùn.\nẸ ṣe èyí: Ẹ pa nọ́mbà ìtọ́kasí ẹjọ́ yín mọ́.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó pèsè iná mànàmáná tí iṣẹ́ ìṣẹ̀dá ní Nàìjíríà nílò\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Owó iná mànàmáná kò tọ̀nà? Ẹ fi ẹjọ́ sùn DisCo yín.",
+     "body": "NERC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Ụgwọ ọkụ adịghị mma? Mee mkpesa na DisCo gị.\n\nHa ga-aza n’ime ụbọchị ọrụ 15. Edozighị ya? Bute ya na NERC Forum Office.\n\n1. Degara DisCo gị ma debe nọmba ntụaka\n2. Chere ruo ụbọchị ọrụ 15\n3. Edozighị ya? Bute ya na NERC Forum Office\n\n✕ Ịkwụsị ịkwụ ụgwọ na-enweghị mkpesa\n✓ Debe nọmba ntụaka mkpesa gị\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-enye ọkụ eletrik mmepụta ihe na Naịjirịa chọrọ” (Manifesto APC 2027–2031, peeji 73)",
+     "tags": "#PublicService #Nigeria #EnergyPower",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Debe nọmba ntụaka mkpesa gị.",
+     "whatsapp": "*Ụgwọ ọkụ adịghị mma? Mee mkpesa na DisCo gị.*\nHa ga-aza n’ime ụbọchị ọrụ 15. Edozighị ya? Bute ya na NERC Forum Office.\n\n1. Degara DisCo gị ma debe nọmba ntụaka\n2. Chere ruo ụbọchị ọrụ 15\n3. Edozighị ya? Bute ya na NERC Forum Office\n\n✓ Debe nọmba ntụaka mkpesa gị\n✕ Ịkwụsị ịkwụ ụgwọ na-enweghị mkpesa\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-enye ọkụ eletrik mmepụta ihe na Naịjirịa chọrọ” (Manifesto APC 2027–2031, peeji 73)\n\nDebe nọmba ntụaka mkpesa gị.",
+     "sms": "NERC: Ụgwọ ọkụ adịghị mma? Mee mkpesa na DisCo gị. Debe nọmba ntụaka mkpesa gị.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Nigerian Electricity Regulatory Commission.\nỤgwọ ọkụ adịghị mma? Mee mkpesa na DisCo gị.\nHa ga-aza n’ime ụbọchị ọrụ 15. Edozighị ya? Bute ya na NERC Forum Office.\nNke a bụ ihe unu ga-eme.\nNke mbụ, degara DisCo gị ma debe nọmba ntụaka.\nỌzọ, chere ruo ụbọchị ọrụ 15.\nMgbe ahụ, edozighị ya? Bute ya na NERC Forum Office.\nEmela nke a: ịkwụsị ịkwụ ụgwọ na-enweghị mkpesa.\nMee nke a: debe nọmba ntụaka mkpesa gị.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-enye ọkụ eletrik mmepụta ihe na Naịjirịa chọrọ\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Deliver the Power Nigerian Production Needs",
+     "page": 73,
+     "headline": "Ụgwọ ọkụ adịghị mma? Mee mkpesa na DisCo gị.",
+     "body": "NERC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-CDCFIB-FREE-RECRUITMENT": {
+   "id": "C-CDCFIB-FREE-RECRUITMENT",
+   "slug": "cdcfib-free-recruitment",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities",
+    "page": 44,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Nobody can sell you a uniform job.\n\nRecruitment into NSCDC, Correctional, Fire and Immigration is free. Apply only on recruitment.cdcfib.gov.ng.\n\n1. Go only to recruitment.cdcfib.gov.ng\n2. Fill the form yourself\n3. Never pay anyone for a slot\n\n✕ Pay anyone who promises you a job\n✓ Check updates only on recruitment.cdcfib.gov.ng\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities” (APC Manifesto 2027–2031, page 44)",
+     "tags": "#PublicService #Nigeria #LabourSkills",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check updates only on recruitment.cdcfib.gov.ng.",
+     "whatsapp": "*Nobody can sell you a uniform job.*\nRecruitment into NSCDC, Correctional, Fire and Immigration is free. Apply only on recruitment.cdcfib.gov.ng.\n\n1. Go only to recruitment.cdcfib.gov.ng\n2. Fill the form yourself\n3. Never pay anyone for a slot\n\n✓ Check updates only on recruitment.cdcfib.gov.ng\n✕ Pay anyone who promises you a job\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities” (APC Manifesto 2027–2031, page 44)\n\nCheck updates only on recruitment.cdcfib.gov.ng.",
+     "sms": "CDCFIB: Nobody can sell you a uniform job. Check updates only on recruitment.cdcfib.gov.ng.",
+     "announcer": "Attention, please. This is a public message about the Civil Defence, Correctional, Fire and Immigration Services Board.\nNobody can sell you a uniform job.\nRecruitment into NSCDC, Correctional, Fire and Immigration is free. Apply only on recruitment.cdcfib.gov.ng.\nHere is what to do.\nFirst, go only to recruitment.cdcfib.gov.ng.\nNext, fill the form yourself.\nThen, never pay anyone for a slot.\nDo not do this: pay anyone who promises you a job.\nDo this: check updates only on recruitment.cdcfib.gov.ng.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities",
+     "page": 44,
+     "headline": "Nobody can sell you a uniform job.",
+     "body": "CDCFIB",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Nobody fit sell you uniform work.\n\nRecruitment enter NSCDC, Correctional, Fire and Immigration na free. Apply only for recruitment.cdcfib.gov.ng.\n\n1. Go only to recruitment.cdcfib.gov.ng\n2. Fill di form by yourself\n3. No ever pay anybody for slot\n\n✕ Pay anybody wey promise you work\n✓ Check update only for recruitment.cdcfib.gov.ng\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go push youth work, money for business, and digital skills make dem move fast” (APC Manifesto 2027–2031, page 44)",
+     "tags": "#PublicService #Nigeria #LabourSkills",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check update only for recruitment.cdcfib.gov.ng.",
+     "whatsapp": "*Nobody fit sell you uniform work.*\nRecruitment enter NSCDC, Correctional, Fire and Immigration na free. Apply only for recruitment.cdcfib.gov.ng.\n\n1. Go only to recruitment.cdcfib.gov.ng\n2. Fill di form by yourself\n3. No ever pay anybody for slot\n\n✓ Check update only for recruitment.cdcfib.gov.ng\n✕ Pay anybody wey promise you work\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go push youth work, money for business, and digital skills make dem move fast” (APC Manifesto 2027–2031, page 44)\n\nCheck update only for recruitment.cdcfib.gov.ng.",
+     "sms": "CDCFIB: Nobody fit sell you uniform work. Check update only for recruitment.cdcfib.gov.ng.",
+     "announcer": "Abeg, listen well. Dis na public message about Civil Defence, Correctional, Fire and Immigration Services Board.\nNobody fit sell you uniform work.\nRecruitment enter NSCDC, Correctional, Fire and Immigration na free. Apply only for recruitment.cdcfib.gov.ng.\nSee wetin you go do.\nFirst, go only to recruitment.cdcfib.gov.ng.\nNext, fill di form by yourself.\nDen, no ever pay anybody for slot.\nNo do dis one: pay anybody wey promise you work.\nDo dis one: check update only for recruitment.cdcfib.gov.ng.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go push youth work, money for business, and digital skills make dem move fast\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities",
+     "page": 44,
+     "headline": "Nobody fit sell you uniform work.",
+     "body": "CDCFIB",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Babu wanda zai iya sayar maka da aikin kakin soja.\n\nƊaukar ma’aikata a NSCDC, Gidan Gyaran Hali, Kashe Gobara da Shige da Fice kyauta ne. Nemi aiki a recruitment.cdcfib.gov.ng kaɗai.\n\n1. Je recruitment.cdcfib.gov.ng kaɗai\n2. Cika fom ɗin da kanka\n3. Kada ka taɓa biyan kowa don gurbi\n\n✕ Biyan duk wanda ya yi maka alkawarin aiki\n✓ Duba sabbin labarai a recruitment.cdcfib.gov.ng kaɗai\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu hanzarta ayyukan yi ga matasa, kuɗin kasuwanci da ƙwarewar fasahar zamani” (Manufesto na APC 2027–2031, shafi na 44)",
+     "tags": "#PublicService #Nigeria #LabourSkills",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Duba sabbin labarai a recruitment.cdcfib.gov.ng kaɗai.",
+     "whatsapp": "*Babu wanda zai iya sayar maka da aikin kakin soja.*\nƊaukar ma’aikata a NSCDC, Gidan Gyaran Hali, Kashe Gobara da Shige da Fice kyauta ne. Nemi aiki a recruitment.cdcfib.gov.ng kaɗai.\n\n1. Je recruitment.cdcfib.gov.ng kaɗai\n2. Cika fom ɗin da kanka\n3. Kada ka taɓa biyan kowa don gurbi\n\n✓ Duba sabbin labarai a recruitment.cdcfib.gov.ng kaɗai\n✕ Biyan duk wanda ya yi maka alkawarin aiki\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu hanzarta ayyukan yi ga matasa, kuɗin kasuwanci da ƙwarewar fasahar zamani” (Manufesto na APC 2027–2031, shafi na 44)\n\nDuba sabbin labarai a recruitment.cdcfib.gov.ng kaɗai.",
+     "sms": "CDCFIB: Babu wanda zai iya sayar maka da aikin kakin soja. Duba sabbin labarai a recruitment.cdcfib.gov.ng kaɗai.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Civil Defence, Correctional, Fire and Immigration Services Board.\nBabu wanda zai iya sayar maka da aikin kakin soja.\nƊaukar ma’aikata a NSCDC, Gidan Gyaran Hali, Kashe Gobara da Shige da Fice kyauta ne. Nemi aiki a recruitment.cdcfib.gov.ng kaɗai.\nGa abin da za ku yi.\nDa farko, je recruitment.cdcfib.gov.ng kaɗai.\nSannan, cika fom ɗin da kanka.\nBayan haka, kada ka taɓa biyan kowa don gurbi.\nKada ku yi wannan: biyan duk wanda ya yi maka alkawarin aiki.\nKu yi wannan: duba sabbin labarai a recruitment.cdcfib.gov.ng kaɗai.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu hanzarta ayyukan yi ga matasa, kuɗin kasuwanci da ƙwarewar fasahar zamani\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities",
+     "page": 44,
+     "headline": "Babu wanda zai iya sayar maka da aikin kakin soja.",
+     "body": "CDCFIB",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Kò sí ẹni tó lè ta iṣẹ́ aṣọ-ìjọba fún yín.\n\nÌgbaniṣiṣẹ́ sí NSCDC, Correctional, Fire àti Immigration jẹ́ ọ̀fẹ́. Ẹ forúkọ sílẹ̀ lórí recruitment.cdcfib.gov.ng nìkan.\n\n1. Ẹ lọ sí recruitment.cdcfib.gov.ng nìkan\n2. Ẹ kún fọ́ọ̀mù náà fúnra yín\n3. Ẹ má ṣe san owó fún ẹnikẹ́ni fún àyè\n\n✕ San owó fún ẹnikẹ́ni tó ṣèlérí iṣẹ́ fún yín\n✓ Ẹ wo ìròyìn lórí recruitment.cdcfib.gov.ng nìkan\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó mú iṣẹ́ fún àwọn ọ̀dọ́, owó fún iṣẹ́ ajé àti ìmọ̀ ẹ̀rọ ayélujára yára síi” (Manifesto APC 2027–2031, ojú ìwé 44)",
+     "tags": "#PublicService #Nigeria #LabourSkills",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ wo ìròyìn lórí recruitment.cdcfib.gov.ng nìkan.",
+     "whatsapp": "*Kò sí ẹni tó lè ta iṣẹ́ aṣọ-ìjọba fún yín.*\nÌgbaniṣiṣẹ́ sí NSCDC, Correctional, Fire àti Immigration jẹ́ ọ̀fẹ́. Ẹ forúkọ sílẹ̀ lórí recruitment.cdcfib.gov.ng nìkan.\n\n1. Ẹ lọ sí recruitment.cdcfib.gov.ng nìkan\n2. Ẹ kún fọ́ọ̀mù náà fúnra yín\n3. Ẹ má ṣe san owó fún ẹnikẹ́ni fún àyè\n\n✓ Ẹ wo ìròyìn lórí recruitment.cdcfib.gov.ng nìkan\n✕ San owó fún ẹnikẹ́ni tó ṣèlérí iṣẹ́ fún yín\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó mú iṣẹ́ fún àwọn ọ̀dọ́, owó fún iṣẹ́ ajé àti ìmọ̀ ẹ̀rọ ayélujára yára síi” (Manifesto APC 2027–2031, ojú ìwé 44)\n\nẸ wo ìròyìn lórí recruitment.cdcfib.gov.ng nìkan.",
+     "sms": "CDCFIB: Kò sí ẹni tó lè ta iṣẹ́ aṣọ-ìjọba fún yín. Ẹ wo ìròyìn lórí recruitment.cdcfib.gov.ng nìkan.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Civil Defence, Correctional, Fire and Immigration Services Board nìyí.\nKò sí ẹni tó lè ta iṣẹ́ aṣọ-ìjọba fún yín.\nÌgbaniṣiṣẹ́ sí NSCDC, Correctional, Fire àti Immigration jẹ́ ọ̀fẹ́. Ẹ forúkọ sílẹ̀ lórí recruitment.cdcfib.gov.ng nìkan.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ lọ sí recruitment.cdcfib.gov.ng nìkan.\nLẹ́yìn náà, Ẹ kún fọ́ọ̀mù náà fúnra yín.\nLẹ́yìn ìyẹn, Ẹ má ṣe san owó fún ẹnikẹ́ni fún àyè.\nẸ má ṣe èyí: san owó fún ẹnikẹ́ni tó ṣèlérí iṣẹ́ fún yín.\nẸ ṣe èyí: Ẹ wo ìròyìn lórí recruitment.cdcfib.gov.ng nìkan.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó mú iṣẹ́ fún àwọn ọ̀dọ́, owó fún iṣẹ́ ajé àti ìmọ̀ ẹ̀rọ ayélujára yára síi\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities",
+     "page": 44,
+     "headline": "Kò sí ẹni tó lè ta iṣẹ́ aṣọ-ìjọba fún yín.",
+     "body": "CDCFIB",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Ọ dịghị onye nwere ike ire gị ọrụ uwe ojii.\n\nMbanye ọrụ na NSCDC, Correctional, Fire na Immigration bụ n’efu. Tinye akwụkwọ naanị na recruitment.cdcfib.gov.ng.\n\n1. Gaa naanị recruitment.cdcfib.gov.ng\n2. Dejupụta fọm ahụ n’onwe gị\n3. Akwụla onye ọ bụla ego maka ohere\n\n✕ Ịkwụ onye ọ bụla kwere gị nkwa ọrụ ego\n✓ Lelee ozi ọhụrụ naanị na recruitment.cdcfib.gov.ng\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-eme ka ọrụ ndị ntorobịa, ego maka azụmahịa na nka dijitalụ gaa n’ihu ngwa ngwa” (Manifesto APC 2027–2031, peeji 44)",
+     "tags": "#PublicService #Nigeria #LabourSkills",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Lelee ozi ọhụrụ naanị na recruitment.cdcfib.gov.ng.",
+     "whatsapp": "*Ọ dịghị onye nwere ike ire gị ọrụ uwe ojii.*\nMbanye ọrụ na NSCDC, Correctional, Fire na Immigration bụ n’efu. Tinye akwụkwọ naanị na recruitment.cdcfib.gov.ng.\n\n1. Gaa naanị recruitment.cdcfib.gov.ng\n2. Dejupụta fọm ahụ n’onwe gị\n3. Akwụla onye ọ bụla ego maka ohere\n\n✓ Lelee ozi ọhụrụ naanị na recruitment.cdcfib.gov.ng\n✕ Ịkwụ onye ọ bụla kwere gị nkwa ọrụ ego\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-eme ka ọrụ ndị ntorobịa, ego maka azụmahịa na nka dijitalụ gaa n’ihu ngwa ngwa” (Manifesto APC 2027–2031, peeji 44)\n\nLelee ozi ọhụrụ naanị na recruitment.cdcfib.gov.ng.",
+     "sms": "CDCFIB: Ọ dịghị onye nwere ike ire gị ọrụ uwe ojii. Lelee ozi ọhụrụ naanị na recruitment.cdcfib.gov.ng.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Civil Defence, Correctional, Fire and Immigration Services Board.\nỌ dịghị onye nwere ike ire gị ọrụ uwe ojii.\nMbanye ọrụ na NSCDC, Correctional, Fire na Immigration bụ n’efu. Tinye akwụkwọ naanị na recruitment.cdcfib.gov.ng.\nNke a bụ ihe unu ga-eme.\nNke mbụ, gaa naanị recruitment.cdcfib.gov.ng.\nỌzọ, dejupụta fọm ahụ n’onwe gị.\nMgbe ahụ, akwụla onye ọ bụla ego maka ohere.\nEmela nke a: ịkwụ onye ọ bụla kwere gị nkwa ọrụ ego.\nMee nke a: lelee ozi ọhụrụ naanị na recruitment.cdcfib.gov.ng.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-eme ka ọrụ ndị ntorobịa, ego maka azụmahịa na nka dijitalụ gaa n’ihu ngwa ngwa\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Accelerate Youth Employment, Enterprise Finance, And Digital Capabilities",
+     "page": 44,
+     "headline": "Ọ dịghị onye nwere ike ire gị ọrụ uwe ojii.",
+     "body": "CDCFIB",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-NCDC-LASSA-FOOD": {
+   "id": "C-NCDC-LASSA-FOOD",
+   "slug": "ncdc-lassa-food",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Expand Primary Care, Health Insurance, And Medical Manufacturing",
+    "page": 43,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Keep rats away from your food.\n\nRats spread Lassa fever. Got a fever? See a health worker early or call 6232.\n\n1. Store rice, garri and beans in containers with tight lids\n2. Block holes and cover your dustbin\n3. Fever or bleeding? See a health worker early\n\n✕ Dry food on the ground or roadside\n✓ Cover food and block holes\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Expand Primary Care, Health Insurance, And Medical Manufacturing” (APC Manifesto 2027–2031, page 43)",
+     "tags": "#PublicService #Nigeria #Health",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Cover food and block holes.",
+     "whatsapp": "*Keep rats away from your food.*\nRats spread Lassa fever. Got a fever? See a health worker early or call 6232.\n\n1. Store rice, garri and beans in containers with tight lids\n2. Block holes and cover your dustbin\n3. Fever or bleeding? See a health worker early\n\n✓ Cover food and block holes\n✕ Dry food on the ground or roadside\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Expand Primary Care, Health Insurance, And Medical Manufacturing” (APC Manifesto 2027–2031, page 43)\n\nCover food and block holes.",
+     "sms": "NCDC: Keep rats away from your food. Cover food and block holes.",
+     "announcer": "Attention, please. This is a public message about the Nigeria Centre for Disease Control and Prevention.\nKeep rats away from your food.\nRats spread Lassa fever. Got a fever? See a health worker early or call 6232.\nHere is what to do.\nFirst, store rice, garri and beans in containers with tight lids.\nNext, block holes and cover your dustbin.\nThen, fever or bleeding? See a health worker early.\nDo not do this: dry food on the ground or roadside.\nDo this: cover food and block holes.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Expand Primary Care, Health Insurance, And Medical Manufacturing\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Expand Primary Care, Health Insurance, And Medical Manufacturing",
+     "page": 43,
+     "headline": "Keep rats away from your food.",
+     "body": "NCDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Keep rat far from your food.\n\nRat dey spread Lassa fever. You get fever? See health worker early or call 6232.\n\n1. Keep rice, garri and beans for container wey cover tight\n2. Block hole and cover your dustbin\n3. Fever or bleeding? See health worker early\n\n✕ Dry food for ground or roadside\n✓ Cover food and block hole\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go expand primary health care, health insurance, and di making of medicine” (APC Manifesto 2027–2031, page 43)",
+     "tags": "#PublicService #Nigeria #Health",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Cover food and block hole.",
+     "whatsapp": "*Keep rat far from your food.*\nRat dey spread Lassa fever. You get fever? See health worker early or call 6232.\n\n1. Keep rice, garri and beans for container wey cover tight\n2. Block hole and cover your dustbin\n3. Fever or bleeding? See health worker early\n\n✓ Cover food and block hole\n✕ Dry food for ground or roadside\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go expand primary health care, health insurance, and di making of medicine” (APC Manifesto 2027–2031, page 43)\n\nCover food and block hole.",
+     "sms": "NCDC: Keep rat far from your food. Cover food and block hole.",
+     "announcer": "Abeg, listen well. Dis na public message about Nigeria Centre for Disease Control and Prevention.\nKeep rat far from your food.\nRat dey spread Lassa fever. You get fever? See health worker early or call 6232.\nSee wetin you go do.\nFirst, keep rice, garri and beans for container wey cover tight.\nNext, block hole and cover your dustbin.\nDen, fever or bleeding? See health worker early.\nNo do dis one: dry food for ground or roadside.\nDo dis one: cover food and block hole.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go expand primary health care, health insurance, and di making of medicine\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Expand Primary Care, Health Insurance, And Medical Manufacturing",
+     "page": 43,
+     "headline": "Keep rat far from your food.",
+     "body": "NCDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Ka nisantar da beraye daga abincinka.\n\nBeraye suna yaɗa zazzaɓin Lassa. Kana da zazzaɓi? Ga ma’aikacin lafiya da wuri ko ka kira 6232.\n\n1. Ajiye shinkafa, gari da wake a cikin kwantena masu murfi mai matsewa\n2. Toshe ramuka ka rufe kwandon shara\n3. Zazzaɓi ko zubar jini? Ga ma’aikacin lafiya da wuri\n\n✕ Busar da abinci a ƙasa ko bakin hanya\n✓ Rufe abinci ka toshe ramuka\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu faɗaɗa kiwon lafiya a matakin farko, inshorar lafiya da ƙera magunguna” (Manufesto na APC 2027–2031, shafi na 43)",
+     "tags": "#PublicService #Nigeria #Health",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Rufe abinci ka toshe ramuka.",
+     "whatsapp": "*Ka nisantar da beraye daga abincinka.*\nBeraye suna yaɗa zazzaɓin Lassa. Kana da zazzaɓi? Ga ma’aikacin lafiya da wuri ko ka kira 6232.\n\n1. Ajiye shinkafa, gari da wake a cikin kwantena masu murfi mai matsewa\n2. Toshe ramuka ka rufe kwandon shara\n3. Zazzaɓi ko zubar jini? Ga ma’aikacin lafiya da wuri\n\n✓ Rufe abinci ka toshe ramuka\n✕ Busar da abinci a ƙasa ko bakin hanya\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu faɗaɗa kiwon lafiya a matakin farko, inshorar lafiya da ƙera magunguna” (Manufesto na APC 2027–2031, shafi na 43)\n\nRufe abinci ka toshe ramuka.",
+     "sms": "NCDC: Ka nisantar da beraye daga abincinka. Rufe abinci ka toshe ramuka.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Nigeria Centre for Disease Control and Prevention.\nKa nisantar da beraye daga abincinka.\nBeraye suna yaɗa zazzaɓin Lassa. Kana da zazzaɓi? Ga ma’aikacin lafiya da wuri ko ka kira 6232.\nGa abin da za ku yi.\nDa farko, ajiye shinkafa, gari da wake a cikin kwantena masu murfi mai matsewa.\nSannan, toshe ramuka ka rufe kwandon shara.\nBayan haka, zazzaɓi ko zubar jini? Ga ma’aikacin lafiya da wuri.\nKada ku yi wannan: busar da abinci a ƙasa ko bakin hanya.\nKu yi wannan: rufe abinci ka toshe ramuka.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu faɗaɗa kiwon lafiya a matakin farko, inshorar lafiya da ƙera magunguna\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Expand Primary Care, Health Insurance, And Medical Manufacturing",
+     "page": 43,
+     "headline": "Ka nisantar da beraye daga abincinka.",
+     "body": "NCDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Ẹ pa eku mọ́ kúrò nínú oúnjẹ yín.\n\nEku ń tan ibà Lassa kálẹ̀. Ẹ ní ibà? Ẹ rí òṣìṣẹ́ ìlera ní kùtùkùtù tàbí kí ẹ pe 6232.\n\n1. Ẹ kó ìrẹsì, gaàrí àti ẹ̀wà sínú agolo tí ìbòrí rẹ̀ dì\n2. Ẹ dí ihò kí ẹ sì bo àpótí ìdọ̀tí\n3. Ibà tàbí ẹ̀jẹ̀? Ẹ rí òṣìṣẹ́ ìlera ní kùtùkùtù\n\n✕ Sá oúnjẹ sórí ilẹ̀ tàbí ẹ̀gbẹ́ ọ̀nà\n✓ Ẹ bo oúnjẹ kí ẹ sì dí ihò\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó mú ìtọ́jú ìlera alákọ̀ọ́bẹ̀rẹ̀, ìbánigbófò ìlera àti ṣíṣe oògùn gbòòrò síi” (Manifesto APC 2027–2031, ojú ìwé 43)",
+     "tags": "#PublicService #Nigeria #Health",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ bo oúnjẹ kí ẹ sì dí ihò.",
+     "whatsapp": "*Ẹ pa eku mọ́ kúrò nínú oúnjẹ yín.*\nEku ń tan ibà Lassa kálẹ̀. Ẹ ní ibà? Ẹ rí òṣìṣẹ́ ìlera ní kùtùkùtù tàbí kí ẹ pe 6232.\n\n1. Ẹ kó ìrẹsì, gaàrí àti ẹ̀wà sínú agolo tí ìbòrí rẹ̀ dì\n2. Ẹ dí ihò kí ẹ sì bo àpótí ìdọ̀tí\n3. Ibà tàbí ẹ̀jẹ̀? Ẹ rí òṣìṣẹ́ ìlera ní kùtùkùtù\n\n✓ Ẹ bo oúnjẹ kí ẹ sì dí ihò\n✕ Sá oúnjẹ sórí ilẹ̀ tàbí ẹ̀gbẹ́ ọ̀nà\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó mú ìtọ́jú ìlera alákọ̀ọ́bẹ̀rẹ̀, ìbánigbófò ìlera àti ṣíṣe oògùn gbòòrò síi” (Manifesto APC 2027–2031, ojú ìwé 43)\n\nẸ bo oúnjẹ kí ẹ sì dí ihò.",
+     "sms": "NCDC: Ẹ pa eku mọ́ kúrò nínú oúnjẹ yín. Ẹ bo oúnjẹ kí ẹ sì dí ihò.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Nigeria Centre for Disease Control and Prevention nìyí.\nẸ pa eku mọ́ kúrò nínú oúnjẹ yín.\nEku ń tan ibà Lassa kálẹ̀. Ẹ ní ibà? Ẹ rí òṣìṣẹ́ ìlera ní kùtùkùtù tàbí kí ẹ pe 6232.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ kó ìrẹsì, gaàrí àti ẹ̀wà sínú agolo tí ìbòrí rẹ̀ dì.\nLẹ́yìn náà, Ẹ dí ihò kí ẹ sì bo àpótí ìdọ̀tí.\nLẹ́yìn ìyẹn, ibà tàbí ẹ̀jẹ̀? Ẹ rí òṣìṣẹ́ ìlera ní kùtùkùtù.\nẸ má ṣe èyí: sá oúnjẹ sórí ilẹ̀ tàbí ẹ̀gbẹ́ ọ̀nà.\nẸ ṣe èyí: Ẹ bo oúnjẹ kí ẹ sì dí ihò.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó mú ìtọ́jú ìlera alákọ̀ọ́bẹ̀rẹ̀, ìbánigbófò ìlera àti ṣíṣe oògùn gbòòrò síi\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Expand Primary Care, Health Insurance, And Medical Manufacturing",
+     "page": 43,
+     "headline": "Ẹ pa eku mọ́ kúrò nínú oúnjẹ yín.",
+     "body": "NCDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Mee ka oke pụọ n’ebe nri gị dị.\n\nOke na-agbasa ọrịa Lassa. Ị nwere ahụ ọkụ? Hụ onye ọrụ ahụike n’oge ma ọ bụ kpọọ 6232.\n\n1. Debe osikapa, garri na agwa n’ite nwere mkpuchi siri ike\n2. Mechie oghere ma kpuchie ebe nkpofu ahịhịa\n3. Ahụ ọkụ ma ọ bụ ọbara ọgbụgba? Hụ onye ọrụ ahụike n’oge\n\n✕ Ịkpọnwụ nri n’ala ma ọ bụ n’akụkụ ụzọ\n✓ Kpuchie nri ma mechie oghere\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-agbasa nlekọta ahụike mbụ, mkpuchi ahụike na mmepụta ọgwụ” (Manifesto APC 2027–2031, peeji 43)",
+     "tags": "#PublicService #Nigeria #Health",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Kpuchie nri ma mechie oghere.",
+     "whatsapp": "*Mee ka oke pụọ n’ebe nri gị dị.*\nOke na-agbasa ọrịa Lassa. Ị nwere ahụ ọkụ? Hụ onye ọrụ ahụike n’oge ma ọ bụ kpọọ 6232.\n\n1. Debe osikapa, garri na agwa n’ite nwere mkpuchi siri ike\n2. Mechie oghere ma kpuchie ebe nkpofu ahịhịa\n3. Ahụ ọkụ ma ọ bụ ọbara ọgbụgba? Hụ onye ọrụ ahụike n’oge\n\n✓ Kpuchie nri ma mechie oghere\n✕ Ịkpọnwụ nri n’ala ma ọ bụ n’akụkụ ụzọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-agbasa nlekọta ahụike mbụ, mkpuchi ahụike na mmepụta ọgwụ” (Manifesto APC 2027–2031, peeji 43)\n\nKpuchie nri ma mechie oghere.",
+     "sms": "NCDC: Mee ka oke pụọ n’ebe nri gị dị. Kpuchie nri ma mechie oghere.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Nigeria Centre for Disease Control and Prevention.\nMee ka oke pụọ n’ebe nri gị dị.\nOke na-agbasa ọrịa Lassa. Ị nwere ahụ ọkụ? Hụ onye ọrụ ahụike n’oge ma ọ bụ kpọọ 6232.\nNke a bụ ihe unu ga-eme.\nNke mbụ, debe osikapa, garri na agwa n’ite nwere mkpuchi siri ike.\nỌzọ, mechie oghere ma kpuchie ebe nkpofu ahịhịa.\nMgbe ahụ, ahụ ọkụ ma ọ bụ ọbara ọgbụgba? Hụ onye ọrụ ahụike n’oge.\nEmela nke a: ịkpọnwụ nri n’ala ma ọ bụ n’akụkụ ụzọ.\nMee nke a: kpuchie nri ma mechie oghere.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-agbasa nlekọta ahụike mbụ, mkpuchi ahụike na mmepụta ọgwụ\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Expand Primary Care, Health Insurance, And Medical Manufacturing",
+     "page": 43,
+     "headline": "Mee ka oke pụọ n’ebe nri gị dị.",
+     "body": "NCDC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-COREN-REGISTERED-ENGINEER": {
+   "id": "C-COREN-REGISTERED-ENGINEER",
+   "slug": "coren-registered-engineer",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles",
+    "page": 49,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Building a house? Ask for the COREN number.\n\nUse only an engineer registered with COREN. Check the number before work starts.\n\n1. Ask the engineer for a COREN registration number\n2. Check it with COREN before work starts\n3. See a quack at work? Report it to COREN\n\n✕ Let a quack design or supervise your building\n✓ Ask for the COREN number\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles” (APC Manifesto 2027–2031, page 49)",
+     "tags": "#PublicService #Nigeria #HousingUrban",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ask for the COREN number.",
+     "whatsapp": "*Building a house? Ask for the COREN number.*\nUse only an engineer registered with COREN. Check the number before work starts.\n\n1. Ask the engineer for a COREN registration number\n2. Check it with COREN before work starts\n3. See a quack at work? Report it to COREN\n\n✓ Ask for the COREN number\n✕ Let a quack design or supervise your building\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles” (APC Manifesto 2027–2031, page 49)\n\nAsk for the COREN number.",
+     "sms": "COREN: Building a house? Ask for the COREN number. Ask for the COREN number.",
+     "announcer": "Attention, please. This is a public message about the Council for the Regulation of Engineering in Nigeria.\nBuilding a house? Ask for the COREN number.\nUse only an engineer registered with COREN. Check the number before work starts.\nHere is what to do.\nFirst, ask the engineer for a COREN registration number.\nNext, check it with COREN before work starts.\nThen, see a quack at work? Report it to COREN.\nDo not do this: let a quack design or supervise your building.\nDo this: ask for the COREN number.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles",
+     "page": 49,
+     "headline": "Building a house? Ask for the COREN number.",
+     "body": "COREN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "You dey build house? Ask for di COREN number.\n\nUse only engineer wey register with COREN. Check di number before work start.\n\n1. Ask di engineer for COREN registration number\n2. Check am with COREN before work start\n3. You see quack dey work? Report am to COREN\n\n✕ Allow quack design or supervise your building\n✓ Ask for di COREN number\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go deliver plenty social housing, mortgage wey people fit afford, and land papers wey dey secure” (APC Manifesto 2027–2031, page 49)",
+     "tags": "#PublicService #Nigeria #HousingUrban",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ask for di COREN number.",
+     "whatsapp": "*You dey build house? Ask for di COREN number.*\nUse only engineer wey register with COREN. Check di number before work start.\n\n1. Ask di engineer for COREN registration number\n2. Check am with COREN before work start\n3. You see quack dey work? Report am to COREN\n\n✓ Ask for di COREN number\n✕ Allow quack design or supervise your building\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go deliver plenty social housing, mortgage wey people fit afford, and land papers wey dey secure” (APC Manifesto 2027–2031, page 49)\n\nAsk for di COREN number.",
+     "sms": "COREN: You dey build house? Ask for di COREN number. Ask for di COREN number.",
+     "announcer": "Abeg, listen well. Dis na public message about Council for the Regulation of Engineering in Nigeria.\nYou dey build house? Ask for di COREN number.\nUse only engineer wey register with COREN. Check di number before work start.\nSee wetin you go do.\nFirst, ask di engineer for COREN registration number.\nNext, check am with COREN before work start.\nDen, you see quack dey work? Report am to COREN.\nNo do dis one: allow quack design or supervise your building.\nDo dis one: ask for di COREN number.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go deliver plenty social housing, mortgage wey people fit afford, and land papers wey dey secure\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles",
+     "page": 49,
+     "headline": "You dey build house? Ask for di COREN number.",
+     "body": "COREN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Kana gina gida? Nemi lambar COREN.\n\nYi amfani da injiniyan da ya yi rijista da COREN kaɗai. Duba lambar kafin aiki ya fara.\n\n1. Nemi injiniyan lambar rijistar COREN\n2. Tabbatar da ita a COREN kafin aiki ya fara\n3. Ka ga ɗan damfara yana aiki? Kai rahoto ga COREN\n\n✕ Barin ɗan damfara ya tsara ko ya kula da ginin ka\n✓ Nemi lambar COREN\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu samar da gidaje masu yawa ga jama’a, lamunin gida mai sauƙi da takardun mallakar fili masu tabbaci” (Manufesto na APC 2027–2031, shafi na 49)",
+     "tags": "#PublicService #Nigeria #HousingUrban",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Nemi lambar COREN.",
+     "whatsapp": "*Kana gina gida? Nemi lambar COREN.*\nYi amfani da injiniyan da ya yi rijista da COREN kaɗai. Duba lambar kafin aiki ya fara.\n\n1. Nemi injiniyan lambar rijistar COREN\n2. Tabbatar da ita a COREN kafin aiki ya fara\n3. Ka ga ɗan damfara yana aiki? Kai rahoto ga COREN\n\n✓ Nemi lambar COREN\n✕ Barin ɗan damfara ya tsara ko ya kula da ginin ka\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu samar da gidaje masu yawa ga jama’a, lamunin gida mai sauƙi da takardun mallakar fili masu tabbaci” (Manufesto na APC 2027–2031, shafi na 49)\n\nNemi lambar COREN.",
+     "sms": "COREN: Kana gina gida? Nemi lambar COREN. Nemi lambar COREN.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Council for the Regulation of Engineering in Nigeria.\nKana gina gida? Nemi lambar COREN.\nYi amfani da injiniyan da ya yi rijista da COREN kaɗai. Duba lambar kafin aiki ya fara.\nGa abin da za ku yi.\nDa farko, nemi injiniyan lambar rijistar COREN.\nSannan, tabbatar da ita a COREN kafin aiki ya fara.\nBayan haka, ka ga ɗan damfara yana aiki? Kai rahoto ga COREN.\nKada ku yi wannan: barin ɗan damfara ya tsara ko ya kula da ginin ka.\nKu yi wannan: nemi lambar COREN.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu samar da gidaje masu yawa ga jama’a, lamunin gida mai sauƙi da takardun mallakar fili masu tabbaci\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles",
+     "page": 49,
+     "headline": "Kana gina gida? Nemi lambar COREN.",
+     "body": "COREN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Ẹ ń kọ́ ilé? Ẹ béèrè nọ́mbà COREN.\n\nẸ lo onímọ̀-ẹ̀rọ tó forúkọ sílẹ̀ pẹ̀lú COREN nìkan. Ẹ ṣàyẹ̀wò nọ́mbà náà kí iṣẹ́ tó bẹ̀rẹ̀.\n\n1. Ẹ béèrè nọ́mbà ìforúkọsílẹ̀ COREN lọ́wọ́ onímọ̀-ẹ̀rọ náà\n2. Ẹ ṣàyẹ̀wò rẹ̀ pẹ̀lú COREN kí iṣẹ́ tó bẹ̀rẹ̀\n3. Ẹ rí ayédèrú tó ń ṣiṣẹ́? Ẹ fi tó COREN létí\n\n✕ Jẹ́ kí ayédèrú ṣe àwòrán tàbí bójú tó ilé yín\n✓ Ẹ béèrè nọ́mbà COREN\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó pèsè ilé púpọ̀ fún ará ìlú, owó-ìyáni ilé tí ó rọrùn, àti ìwé-ẹ̀rí ilẹ̀ tí ó dájú” (Manifesto APC 2027–2031, ojú ìwé 49)",
+     "tags": "#PublicService #Nigeria #HousingUrban",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ béèrè nọ́mbà COREN.",
+     "whatsapp": "*Ẹ ń kọ́ ilé? Ẹ béèrè nọ́mbà COREN.*\nẸ lo onímọ̀-ẹ̀rọ tó forúkọ sílẹ̀ pẹ̀lú COREN nìkan. Ẹ ṣàyẹ̀wò nọ́mbà náà kí iṣẹ́ tó bẹ̀rẹ̀.\n\n1. Ẹ béèrè nọ́mbà ìforúkọsílẹ̀ COREN lọ́wọ́ onímọ̀-ẹ̀rọ náà\n2. Ẹ ṣàyẹ̀wò rẹ̀ pẹ̀lú COREN kí iṣẹ́ tó bẹ̀rẹ̀\n3. Ẹ rí ayédèrú tó ń ṣiṣẹ́? Ẹ fi tó COREN létí\n\n✓ Ẹ béèrè nọ́mbà COREN\n✕ Jẹ́ kí ayédèrú ṣe àwòrán tàbí bójú tó ilé yín\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó pèsè ilé púpọ̀ fún ará ìlú, owó-ìyáni ilé tí ó rọrùn, àti ìwé-ẹ̀rí ilẹ̀ tí ó dájú” (Manifesto APC 2027–2031, ojú ìwé 49)\n\nẸ béèrè nọ́mbà COREN.",
+     "sms": "COREN: Ẹ ń kọ́ ilé? Ẹ béèrè nọ́mbà COREN. Ẹ béèrè nọ́mbà COREN.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Council for the Regulation of Engineering in Nigeria nìyí.\nẸ ń kọ́ ilé? Ẹ béèrè nọ́mbà COREN.\nẸ lo onímọ̀-ẹ̀rọ tó forúkọ sílẹ̀ pẹ̀lú COREN nìkan. Ẹ ṣàyẹ̀wò nọ́mbà náà kí iṣẹ́ tó bẹ̀rẹ̀.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ béèrè nọ́mbà ìforúkọsílẹ̀ COREN lọ́wọ́ onímọ̀-ẹ̀rọ náà.\nLẹ́yìn náà, Ẹ ṣàyẹ̀wò rẹ̀ pẹ̀lú COREN kí iṣẹ́ tó bẹ̀rẹ̀.\nLẹ́yìn ìyẹn, Ẹ rí ayédèrú tó ń ṣiṣẹ́? Ẹ fi tó COREN létí.\nẸ má ṣe èyí: jẹ́ kí ayédèrú ṣe àwòrán tàbí bójú tó ilé yín.\nẸ ṣe èyí: Ẹ béèrè nọ́mbà COREN.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó pèsè ilé púpọ̀ fún ará ìlú, owó-ìyáni ilé tí ó rọrùn, àti ìwé-ẹ̀rí ilẹ̀ tí ó dájú\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles",
+     "page": 49,
+     "headline": "Ẹ ń kọ́ ilé? Ẹ béèrè nọ́mbà COREN.",
+     "body": "COREN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Ị na-ewu ụlọ? Rịọ nọmba COREN.\n\nJiri naanị onye injinia debanyere aha na COREN. Lelee nọmba ahụ tupu ọrụ amalite.\n\n1. Rịọ onye injinia nọmba ndebanye aha COREN\n2. Nyochaa ya na COREN tupu ọrụ amalite\n3. Ị hụrụ onye adịgboroja na-arụ ọrụ? Kọọrọ COREN\n\n✕ Ikwe ka onye adịgboroja hazie ma ọ bụ lekọta ụlọ gị\n✓ Rịọ nọmba COREN\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ewepụta ọtụtụ ụlọ ọha, mbinye ego ụlọ dị ọnụ ala, na akwụkwọ ala echekwara nke ọma” (Manifesto APC 2027–2031, peeji 49)",
+     "tags": "#PublicService #Nigeria #HousingUrban",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Rịọ nọmba COREN.",
+     "whatsapp": "*Ị na-ewu ụlọ? Rịọ nọmba COREN.*\nJiri naanị onye injinia debanyere aha na COREN. Lelee nọmba ahụ tupu ọrụ amalite.\n\n1. Rịọ onye injinia nọmba ndebanye aha COREN\n2. Nyochaa ya na COREN tupu ọrụ amalite\n3. Ị hụrụ onye adịgboroja na-arụ ọrụ? Kọọrọ COREN\n\n✓ Rịọ nọmba COREN\n✕ Ikwe ka onye adịgboroja hazie ma ọ bụ lekọta ụlọ gị\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-ewepụta ọtụtụ ụlọ ọha, mbinye ego ụlọ dị ọnụ ala, na akwụkwọ ala echekwara nke ọma” (Manifesto APC 2027–2031, peeji 49)\n\nRịọ nọmba COREN.",
+     "sms": "COREN: Ị na-ewu ụlọ? Rịọ nọmba COREN. Rịọ nọmba COREN.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Council for the Regulation of Engineering in Nigeria.\nỊ na-ewu ụlọ? Rịọ nọmba COREN.\nJiri naanị onye injinia debanyere aha na COREN. Lelee nọmba ahụ tupu ọrụ amalite.\nNke a bụ ihe unu ga-eme.\nNke mbụ, rịọ onye injinia nọmba ndebanye aha COREN.\nỌzọ, nyochaa ya na COREN tupu ọrụ amalite.\nMgbe ahụ, Ị hụrụ onye adịgboroja na-arụ ọrụ? Kọọrọ COREN.\nEmela nke a: ikwe ka onye adịgboroja hazie ma ọ bụ lekọta ụlọ gị.\nMee nke a: rịọ nọmba COREN.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-ewepụta ọtụtụ ụlọ ọha, mbinye ego ụlọ dị ọnụ ala, na akwụkwọ ala echekwara nke ọma\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Deliver Mass Social Housing, Affordable Mortgages, And Secured Land Titles",
+     "page": 49,
+     "headline": "Ị na-ewu ụlọ? Rịọ nọmba COREN.",
+     "body": "COREN",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-NAICOM-LICENSED-INSURER": {
+   "id": "C-NAICOM-LICENSED-INSURER",
+   "slug": "naicom-licensed-insurer",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Protect Consumers And Household Purchasing Power",
+    "page": 48,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "A fake insurance policy pays nothing.\n\nBuy cover only from a company on the NAICOM list at naicom.gov.ng.\n\n1. Check the company on naicom.gov.ng\n2. Check the agent's papers\n3. Keep your policy document safe\n\n✕ Buy a \"cheap\" policy from a roadside agent\n✓ Check the insurer first\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Protect Consumers And Household Purchasing Power” (APC Manifesto 2027–2031, page 48)",
+     "tags": "#PublicService #Nigeria #TaxFinancePensions",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check the insurer first.",
+     "whatsapp": "*A fake insurance policy pays nothing.*\nBuy cover only from a company on the NAICOM list at naicom.gov.ng.\n\n1. Check the company on naicom.gov.ng\n2. Check the agent's papers\n3. Keep your policy document safe\n\n✓ Check the insurer first\n✕ Buy a \"cheap\" policy from a roadside agent\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Protect Consumers And Household Purchasing Power” (APC Manifesto 2027–2031, page 48)\n\nCheck the insurer first.",
+     "sms": "NAICOM: A fake insurance policy pays nothing. Check the insurer first.",
+     "announcer": "Attention, please. This is a public message about the National Insurance Commission.\nA fake insurance policy pays nothing.\nBuy cover only from a company on the NAICOM list at naicom.gov.ng.\nHere is what to do.\nFirst, check the company on naicom.gov.ng.\nNext, check the agent's papers.\nThen, keep your policy document safe.\nDo not do this: buy a \"cheap\" policy from a roadside agent.\nDo this: check the insurer first.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Protect Consumers And Household Purchasing Power\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "A fake insurance policy pays nothing.",
+     "body": "NAICOM",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Fake insurance policy no dey pay anything.\n\nBuy insurance only from company wey dey NAICOM list for naicom.gov.ng.\n\n1. Check di company for naicom.gov.ng\n2. Check di agent papers\n3. Keep your policy document well\n\n✕ Buy \"cheap\" policy from road-side agent\n✓ Check di insurer first\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go protect customers and di money wey every house fit take buy tins” (APC Manifesto 2027–2031, page 48)",
+     "tags": "#PublicService #Nigeria #TaxFinancePensions",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Check di insurer first.",
+     "whatsapp": "*Fake insurance policy no dey pay anything.*\nBuy insurance only from company wey dey NAICOM list for naicom.gov.ng.\n\n1. Check di company for naicom.gov.ng\n2. Check di agent papers\n3. Keep your policy document well\n\n✓ Check di insurer first\n✕ Buy \"cheap\" policy from road-side agent\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go protect customers and di money wey every house fit take buy tins” (APC Manifesto 2027–2031, page 48)\n\nCheck di insurer first.",
+     "sms": "NAICOM: Fake insurance policy no dey pay anything. Check di insurer first.",
+     "announcer": "Abeg, listen well. Dis na public message about National Insurance Commission.\nFake insurance policy no dey pay anything.\nBuy insurance only from company wey dey NAICOM list for naicom.gov.ng.\nSee wetin you go do.\nFirst, check di company for naicom.gov.ng.\nNext, check di agent papers.\nDen, keep your policy document well.\nNo do dis one: buy \"cheap\" policy from road-side agent.\nDo dis one: check di insurer first.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go protect customers and di money wey every house fit take buy tins\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Fake insurance policy no dey pay anything.",
+     "body": "NAICOM",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Inshorar bogi ba ta biyan komai.\n\nSayi inshora daga kamfanin da ke cikin jerin NAICOM a naicom.gov.ng kaɗai.\n\n1. Duba kamfanin a naicom.gov.ng\n2. Duba takardun wakilin\n3. Ajiye takardar inshorarka lafiya\n\n✕ Sayen inshora \"mai arha\" daga wakilin bakin hanya\n✓ Duba kamfanin inshora da farko\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu kare masu sayayya da ƙarfin sayayyar gidaje” (Manufesto na APC 2027–2031, shafi na 48)",
+     "tags": "#PublicService #Nigeria #TaxFinancePensions",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Duba kamfanin inshora da farko.",
+     "whatsapp": "*Inshorar bogi ba ta biyan komai.*\nSayi inshora daga kamfanin da ke cikin jerin NAICOM a naicom.gov.ng kaɗai.\n\n1. Duba kamfanin a naicom.gov.ng\n2. Duba takardun wakilin\n3. Ajiye takardar inshorarka lafiya\n\n✓ Duba kamfanin inshora da farko\n✕ Sayen inshora \"mai arha\" daga wakilin bakin hanya\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu kare masu sayayya da ƙarfin sayayyar gidaje” (Manufesto na APC 2027–2031, shafi na 48)\n\nDuba kamfanin inshora da farko.",
+     "sms": "NAICOM: Inshorar bogi ba ta biyan komai. Duba kamfanin inshora da farko.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da National Insurance Commission.\nInshorar bogi ba ta biyan komai.\nSayi inshora daga kamfanin da ke cikin jerin NAICOM a naicom.gov.ng kaɗai.\nGa abin da za ku yi.\nDa farko, duba kamfanin a naicom.gov.ng.\nSannan, duba takardun wakilin.\nBayan haka, ajiye takardar inshorarka lafiya.\nKada ku yi wannan: sayen inshora \"mai arha\" daga wakilin bakin hanya.\nKu yi wannan: duba kamfanin inshora da farko.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu kare masu sayayya da ƙarfin sayayyar gidaje\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Inshorar bogi ba ta biyan komai.",
+     "body": "NAICOM",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Ìbánigbófò ayédèrú kò ní san nǹkan kan.\n\nẸ ra ìbánigbófò lọ́wọ́ ilé-iṣẹ́ tó wà lórí àkọsílẹ̀ NAICOM ní naicom.gov.ng nìkan.\n\n1. Ẹ ṣàyẹ̀wò ilé-iṣẹ́ náà lórí naicom.gov.ng\n2. Ẹ ṣàyẹ̀wò ìwé aṣojú náà\n3. Ẹ pa ìwé ìbánigbófò yín mọ́ dáadáa\n\n✕ Ra ìbánigbófò \"olówó pọ́ọ́kú\" lọ́wọ́ aṣojú ẹ̀gbẹ́ ọ̀nà\n✓ Ẹ kọ́kọ́ ṣàyẹ̀wò ilé-iṣẹ́ ìbánigbófò\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé” (Manifesto APC 2027–2031, ojú ìwé 48)",
+     "tags": "#PublicService #Nigeria #TaxFinancePensions",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ kọ́kọ́ ṣàyẹ̀wò ilé-iṣẹ́ ìbánigbófò.",
+     "whatsapp": "*Ìbánigbófò ayédèrú kò ní san nǹkan kan.*\nẸ ra ìbánigbófò lọ́wọ́ ilé-iṣẹ́ tó wà lórí àkọsílẹ̀ NAICOM ní naicom.gov.ng nìkan.\n\n1. Ẹ ṣàyẹ̀wò ilé-iṣẹ́ náà lórí naicom.gov.ng\n2. Ẹ ṣàyẹ̀wò ìwé aṣojú náà\n3. Ẹ pa ìwé ìbánigbófò yín mọ́ dáadáa\n\n✓ Ẹ kọ́kọ́ ṣàyẹ̀wò ilé-iṣẹ́ ìbánigbófò\n✕ Ra ìbánigbófò \"olówó pọ́ọ́kú\" lọ́wọ́ aṣojú ẹ̀gbẹ́ ọ̀nà\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé” (Manifesto APC 2027–2031, ojú ìwé 48)\n\nẸ kọ́kọ́ ṣàyẹ̀wò ilé-iṣẹ́ ìbánigbófò.",
+     "sms": "NAICOM: Ìbánigbófò ayédèrú kò ní san nǹkan kan. Ẹ kọ́kọ́ ṣàyẹ̀wò ilé-iṣẹ́ ìbánigbófò.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa National Insurance Commission nìyí.\nÌbánigbófò ayédèrú kò ní san nǹkan kan.\nẸ ra ìbánigbófò lọ́wọ́ ilé-iṣẹ́ tó wà lórí àkọsílẹ̀ NAICOM ní naicom.gov.ng nìkan.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ ṣàyẹ̀wò ilé-iṣẹ́ náà lórí naicom.gov.ng.\nLẹ́yìn náà, Ẹ ṣàyẹ̀wò ìwé aṣojú náà.\nLẹ́yìn ìyẹn, Ẹ pa ìwé ìbánigbófò yín mọ́ dáadáa.\nẸ má ṣe èyí: ra ìbánigbófò \"olówó pọ́ọ́kú\" lọ́wọ́ aṣojú ẹ̀gbẹ́ ọ̀nà.\nẸ ṣe èyí: Ẹ kọ́kọ́ ṣàyẹ̀wò ilé-iṣẹ́ ìbánigbófò.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Ìbánigbófò ayédèrú kò ní san nǹkan kan.",
+     "body": "NAICOM",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Mkpuchi inshọransị adịgboroja anaghị akwụ ihe ọ bụla.\n\nZụta inshọransị naanị n’aka ụlọ ọrụ nọ na ndepụta NAICOM na naicom.gov.ng.\n\n1. Lelee ụlọ ọrụ ahụ na naicom.gov.ng\n2. Lelee akwụkwọ onye nnọchite ahụ\n3. Debe akwụkwọ inshọransị gị nke ọma\n\n✕ Ịzụta inshọransị \"dị ọnụ ala\" n’aka onye nnọchite n’akụkụ ụzọ\n✓ Buru ụzọ lelee ụlọ ọrụ inshọransị\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe” (Manifesto APC 2027–2031, peeji 48)",
+     "tags": "#PublicService #Nigeria #TaxFinancePensions",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Buru ụzọ lelee ụlọ ọrụ inshọransị.",
+     "whatsapp": "*Mkpuchi inshọransị adịgboroja anaghị akwụ ihe ọ bụla.*\nZụta inshọransị naanị n’aka ụlọ ọrụ nọ na ndepụta NAICOM na naicom.gov.ng.\n\n1. Lelee ụlọ ọrụ ahụ na naicom.gov.ng\n2. Lelee akwụkwọ onye nnọchite ahụ\n3. Debe akwụkwọ inshọransị gị nke ọma\n\n✓ Buru ụzọ lelee ụlọ ọrụ inshọransị\n✕ Ịzụta inshọransị \"dị ọnụ ala\" n’aka onye nnọchite n’akụkụ ụzọ\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe” (Manifesto APC 2027–2031, peeji 48)\n\nBuru ụzọ lelee ụlọ ọrụ inshọransị.",
+     "sms": "NAICOM: Mkpuchi inshọransị adịgboroja anaghị akwụ ihe ọ bụla. Buru ụzọ lelee ụlọ ọrụ inshọransị.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara National Insurance Commission.\nMkpuchi inshọransị adịgboroja anaghị akwụ ihe ọ bụla.\nZụta inshọransị naanị n’aka ụlọ ọrụ nọ na ndepụta NAICOM na naicom.gov.ng.\nNke a bụ ihe unu ga-eme.\nNke mbụ, lelee ụlọ ọrụ ahụ na naicom.gov.ng.\nỌzọ, lelee akwụkwọ onye nnọchite ahụ.\nMgbe ahụ, debe akwụkwọ inshọransị gị nke ọma.\nEmela nke a: ịzụta inshọransị \"dị ọnụ ala\" n’aka onye nnọchite n’akụkụ ụzọ.\nMee nke a: buru ụzọ lelee ụlọ ọrụ inshọransị.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Mkpuchi inshọransị adịgboroja anaghị akwụ ihe ọ bụla.",
+     "body": "NAICOM",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  },
+  "C-FCCPC-COMPLAIN": {
+   "id": "C-FCCPC-COMPLAIN",
+   "slug": "fccpc-complain",
+   "sponsor": {
+    "pol": true,
+    "name": "Bola Ahmed Tinubu",
+    "line": "Candidate for President",
+    "quote": "We Will Protect Consumers And Household Purchasing Power",
+    "page": 48,
+    "none": null,
+    "blocked": ""
+   },
+   "langs": {
+    "en": {
+     "img": "core",
+     "caption": "Seller not listening? Tell the FCCPC.\n\nComplain to the seller first. Still stuck? Use complaints.fccpc.gov.ng or call 0805 600 2020.\n\n1. Complain to the seller first\n2. Keep your receipt and photos\n3. Not fixed? Go to complaints.fccpc.gov.ng\n\n✕ Keep quiet and lose your money\n✓ Keep your receipt\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Protect Consumers And Household Purchasing Power” (APC Manifesto 2027–2031, page 48)",
+     "tags": "#PublicService #Nigeria #ConsumerProtectionStandards",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Keep your receipt.",
+     "whatsapp": "*Seller not listening? Tell the FCCPC.*\nComplain to the seller first. Still stuck? Use complaints.fccpc.gov.ng or call 0805 600 2020.\n\n1. Complain to the seller first\n2. Keep your receipt and photos\n3. Not fixed? Go to complaints.fccpc.gov.ng\n\n✓ Keep your receipt\n✕ Keep quiet and lose your money\n\nSponsored by Bola Ahmed Tinubu, Candidate for President.\nFrom the manifesto: “We Will Protect Consumers And Household Purchasing Power” (APC Manifesto 2027–2031, page 48)\n\nKeep your receipt.",
+     "sms": "FCCPC: Seller not listening? Tell the FCCPC. Keep your receipt.",
+     "announcer": "Attention, please. This is a public message about the Federal Competition and Consumer Protection Commission.\nSeller not listening? Tell the FCCPC.\nComplain to the seller first. Still stuck? Use complaints.fccpc.gov.ng or call 0805 600 2020.\nHere is what to do.\nFirst, complain to the seller first.\nNext, keep your receipt and photos.\nThen, not fixed? Go to complaints.fccpc.gov.ng.\nDo not do this: keep quiet and lose your money.\nDo this: keep your receipt.\nThis message is sponsored by Bola Ahmed Tinubu, Candidate for President.\nThe manifesto says: We Will Protect Consumers And Household Purchasing Power\nThank you for listening.",
+     "tr": "en",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Seller not listening? Tell the FCCPC.",
+     "body": "FCCPC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "pcm": {
+     "img": "core",
+     "caption": "Seller no dey hear you? Tell FCCPC.\n\nComplain to di seller first. E still no work? Use complaints.fccpc.gov.ng or call 0805 600 2020.\n\n1. Complain to di seller first\n2. Keep your receipt and photo\n3. E no fix? Go complaints.fccpc.gov.ng\n\n✕ Keep quiet make your money waste\n✓ Keep your receipt\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go protect customers and di money wey every house fit take buy tins” (APC Manifesto 2027–2031, page 48)",
+     "tags": "#PublicService #Nigeria #ConsumerProtectionStandards",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Keep your receipt.",
+     "whatsapp": "*Seller no dey hear you? Tell FCCPC.*\nComplain to di seller first. E still no work? Use complaints.fccpc.gov.ng or call 0805 600 2020.\n\n1. Complain to di seller first\n2. Keep your receipt and photo\n3. E no fix? Go complaints.fccpc.gov.ng\n\n✓ Keep your receipt\n✕ Keep quiet make your money waste\n\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nFrom di manifesto: “We go protect customers and di money wey every house fit take buy tins” (APC Manifesto 2027–2031, page 48)\n\nKeep your receipt.",
+     "sms": "FCCPC: Seller no dey hear you? Tell FCCPC. Keep your receipt.",
+     "announcer": "Abeg, listen well. Dis na public message about Federal Competition and Consumer Protection Commission.\nSeller no dey hear you? Tell FCCPC.\nComplain to di seller first. E still no work? Use complaints.fccpc.gov.ng or call 0805 600 2020.\nSee wetin you go do.\nFirst, complain to di seller first.\nNext, keep your receipt and photo.\nDen, E no fix? Go complaints.fccpc.gov.ng.\nNo do dis one: keep quiet make your money waste.\nDo dis one: keep your receipt.\nNa Bola Ahmed Tinubu, Candidate for President, sponsor dis message.\nDi manifesto talk say: We go protect customers and di money wey every house fit take buy tins\nThank you as you listen.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Seller no dey hear you? Tell FCCPC.",
+     "body": "FCCPC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ha": {
+     "img": "core",
+     "caption": "Mai sayarwa ba ya saurarenka? Faɗa wa FCCPC.\n\nKai ƙara ga mai sayarwa da farko. Har yanzu ba a warware ba? Yi amfani da complaints.fccpc.gov.ng ko kira 0805 600 2020.\n\n1. Kai ƙara ga mai sayarwa da farko\n2. Riƙe rasit da hotuna\n3. Ba a gyara ba? Je complaints.fccpc.gov.ng\n\n✕ Yin shiru ka rasa kuɗinka\n✓ Riƙe rasit ɗinka\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu kare masu sayayya da ƙarfin sayayyar gidaje” (Manufesto na APC 2027–2031, shafi na 48)",
+     "tags": "#PublicService #Nigeria #ConsumerProtectionStandards",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Riƙe rasit ɗinka.",
+     "whatsapp": "*Mai sayarwa ba ya saurarenka? Faɗa wa FCCPC.*\nKai ƙara ga mai sayarwa da farko. Har yanzu ba a warware ba? Yi amfani da complaints.fccpc.gov.ng ko kira 0805 600 2020.\n\n1. Kai ƙara ga mai sayarwa da farko\n2. Riƙe rasit da hotuna\n3. Ba a gyara ba? Je complaints.fccpc.gov.ng\n\n✓ Riƙe rasit ɗinka\n✕ Yin shiru ka rasa kuɗinka\n\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nDaga manufesto: “Za mu kare masu sayayya da ƙarfin sayayyar gidaje” (Manufesto na APC 2027–2031, shafi na 48)\n\nRiƙe rasit ɗinka.",
+     "sms": "FCCPC: Mai sayarwa ba ya saurarenka? Faɗa wa FCCPC. Riƙe rasit ɗinka.",
+     "announcer": "Ku saurara, don Allah. Wannan saƙon jama’a ne game da Federal Competition and Consumer Protection Commission.\nMai sayarwa ba ya saurarenka? Faɗa wa FCCPC.\nKai ƙara ga mai sayarwa da farko. Har yanzu ba a warware ba? Yi amfani da complaints.fccpc.gov.ng ko kira 0805 600 2020.\nGa abin da za ku yi.\nDa farko, kai ƙara ga mai sayarwa da farko.\nSannan, riƙe rasit da hotuna.\nBayan haka, ba a gyara ba? Je complaints.fccpc.gov.ng.\nKada ku yi wannan: yin shiru ka rasa kuɗinka.\nKu yi wannan: riƙe rasit ɗinka.\nBola Ahmed Tinubu, Ɗan takarar Shugaban Ƙasa, ne ya ɗauki nauyin wannan saƙo.\nManufesto ya ce: Za mu kare masu sayayya da ƙarfin sayayyar gidaje\nMun gode da sauraro.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Mai sayarwa ba ya saurarenka? Faɗa wa FCCPC.",
+     "body": "FCCPC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "yo": {
+     "img": "core",
+     "caption": "Olùtajà kò gbọ́ tiyín? Ẹ sọ fún FCCPC.\n\nẸ kọ́kọ́ fi ẹjọ́ sùn olùtajà. Kò tíì yanjú? Ẹ lo complaints.fccpc.gov.ng tàbí kí ẹ pe 0805 600 2020.\n\n1. Ẹ kọ́kọ́ fi ẹjọ́ sùn olùtajà\n2. Ẹ pa rìsíìtì àti fọ́tò yín mọ́\n3. Kò yanjú? Ẹ lọ sí complaints.fccpc.gov.ng\n\n✕ Dákẹ́ kí owó yín sọnù\n✓ Ẹ pa rìsíìtì yín mọ́\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé” (Manifesto APC 2027–2031, ojú ìwé 48)",
+     "tags": "#PublicService #Nigeria #ConsumerProtectionStandards",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Ẹ pa rìsíìtì yín mọ́.",
+     "whatsapp": "*Olùtajà kò gbọ́ tiyín? Ẹ sọ fún FCCPC.*\nẸ kọ́kọ́ fi ẹjọ́ sùn olùtajà. Kò tíì yanjú? Ẹ lo complaints.fccpc.gov.ng tàbí kí ẹ pe 0805 600 2020.\n\n1. Ẹ kọ́kọ́ fi ẹjọ́ sùn olùtajà\n2. Ẹ pa rìsíìtì àti fọ́tò yín mọ́\n3. Kò yanjú? Ẹ lọ sí complaints.fccpc.gov.ng\n\n✓ Ẹ pa rìsíìtì yín mọ́\n✕ Dákẹ́ kí owó yín sọnù\n\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nLáti inú manifesto: “A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé” (Manifesto APC 2027–2031, ojú ìwé 48)\n\nẸ pa rìsíìtì yín mọ́.",
+     "sms": "FCCPC: Olùtajà kò gbọ́ tiyín? Ẹ sọ fún FCCPC. Ẹ pa rìsíìtì yín mọ́.",
+     "announcer": "Ẹ jọ̀ọ́, ẹ tẹ́tí sílẹ̀. Ìkéde fún gbogbo ènìyàn nípa Federal Competition and Consumer Protection Commission nìyí.\nOlùtajà kò gbọ́ tiyín? Ẹ sọ fún FCCPC.\nẸ kọ́kọ́ fi ẹjọ́ sùn olùtajà. Kò tíì yanjú? Ẹ lo complaints.fccpc.gov.ng tàbí kí ẹ pe 0805 600 2020.\nOhun tí ẹ ó ṣe nìyí.\nLákọ̀ọ́kọ́, Ẹ kọ́kọ́ fi ẹjọ́ sùn olùtajà.\nLẹ́yìn náà, Ẹ pa rìsíìtì àti fọ́tò yín mọ́.\nLẹ́yìn ìyẹn, kò yanjú? Ẹ lọ sí complaints.fccpc.gov.ng.\nẸ má ṣe èyí: dákẹ́ kí owó yín sọnù.\nẸ ṣe èyí: Ẹ pa rìsíìtì yín mọ́.\nBola Ahmed Tinubu, Olùdíje fún ipò Ààrẹ, ló ṣe onígbọ̀wọ́ ìkéde yìí.\nManifesto náà sọ pé: A ó dáàbò bo àwọn oníbàárà àti agbára ìnáwó ìdílé\nẸ ṣé fún gbígbọ́.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Olùtajà kò gbọ́ tiyín? Ẹ sọ fún FCCPC.",
+     "body": "FCCPC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    },
+    "ig": {
+     "img": "core",
+     "caption": "Onye na-ere ahịa anaghị ege gị ntị? Gwa FCCPC.\n\nBuru ụzọ mee mkpesa n’aka onye na-ere ahịa. Ọ ka siri ike? Jiri complaints.fccpc.gov.ng ma ọ bụ kpọọ 0805 600 2020.\n\n1. Buru ụzọ mee mkpesa n’aka onye na-ere ahịa\n2. Debe akwụkwọ nnata ego na foto gị\n3. Edozighị ya? Gaa complaints.fccpc.gov.ng\n\n✕ Ịgbachi nkịtị ma tufuo ego gị\n✓ Debe akwụkwọ nnata ego gị\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe” (Manifesto APC 2027–2031, peeji 48)",
+     "tags": "#PublicService #Nigeria #ConsumerProtectionStandards",
+     "first": "[Add your campaign link here, for example your official website or WhatsApp channel]",
+     "signoff": "Debe akwụkwọ nnata ego gị.",
+     "whatsapp": "*Onye na-ere ahịa anaghị ege gị ntị? Gwa FCCPC.*\nBuru ụzọ mee mkpesa n’aka onye na-ere ahịa. Ọ ka siri ike? Jiri complaints.fccpc.gov.ng ma ọ bụ kpọọ 0805 600 2020.\n\n1. Buru ụzọ mee mkpesa n’aka onye na-ere ahịa\n2. Debe akwụkwọ nnata ego na foto gị\n3. Edozighị ya? Gaa complaints.fccpc.gov.ng\n\n✓ Debe akwụkwọ nnata ego gị\n✕ Ịgbachi nkịtị ma tufuo ego gị\n\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nSite na manifesto: “Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe” (Manifesto APC 2027–2031, peeji 48)\n\nDebe akwụkwọ nnata ego gị.",
+     "sms": "FCCPC: Onye na-ere ahịa anaghị ege gị ntị? Gwa FCCPC. Debe akwụkwọ nnata ego gị.",
+     "announcer": "Biko, gee ntị. Nke a bụ ozi ọha gbasara Federal Competition and Consumer Protection Commission.\nOnye na-ere ahịa anaghị ege gị ntị? Gwa FCCPC.\nBuru ụzọ mee mkpesa n’aka onye na-ere ahịa. Ọ ka siri ike? Jiri complaints.fccpc.gov.ng ma ọ bụ kpọọ 0805 600 2020.\nNke a bụ ihe unu ga-eme.\nNke mbụ, buru ụzọ mee mkpesa n’aka onye na-ere ahịa.\nỌzọ, debe akwụkwọ nnata ego na foto gị.\nMgbe ahụ, edozighị ya? Gaa complaints.fccpc.gov.ng.\nEmela nke a: ịgbachi nkịtị ma tufuo ego gị.\nMee nke a: debe akwụkwọ nnata ego gị.\nBola Ahmed Tinubu, Onye na-azọ ọkwa Onyeisi Ala, kwadoro ozi a.\nManifesto ahụ kwuru, sị: Anyị ga-echebe ndị na-azụ ahịa na ike ezinụlọ nwere ịzụ ihe\nDaalụ maka ige ntị.",
+     "tr": "machine",
+     "quote": "We Will Protect Consumers And Household Purchasing Power",
+     "page": 48,
+     "headline": "Onye na-ere ahịa anaghị ege gị ntị? Gwa FCCPC.",
+     "body": "FCCPC",
+     "files": [
+      "fullbleed-lead",
+      "fullbleed-status",
+      "infographic-lead",
+      "infographic-status",
+      "poster-lead",
+      "poster-status"
+     ]
+    }
+   }
+  }
+ }
+}
