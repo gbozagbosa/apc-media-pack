@@ -201,9 +201,9 @@ main{padding-top:12px;padding-bottom:40px}
 <aside class="drawer" id="drawer" role="dialog" aria-label="How to post">
  <div class="dh"><b>How to post</b><button class="icon" id="dClose" aria-label="Close">✕</button></div>
  <ol>
-  <li>Pick a day, a language and a look.</li>
+  <li>Pick a day, a language and a look: Poster, Infographic, Full-bleed or Illustration. The carousel and the reel follow the look you pick.</li>
   <li>Tap a poster. Choose <b>Main 4:5</b> for Facebook, Instagram and X, or <b>Status 9:16</b> for WhatsApp Status and TikTok.</li>
-  <li>Pick <b>Picture</b>, <b>Carousel</b> (6 slides) or <b>Reel</b> (15-second video with the theme tune). Tap the Open button, then save it to your phone.</li>
+  <li>Pick <b>Picture</b>, <b>Carousel</b> (5 to 6 slides) or <b>Reel</b> (15-second video with the theme tune). Tap the Open button, then save it to your phone.</li>
   <li>Copy the <b>Caption</b> and paste it under the picture. Post the <b>First comment</b> as the first comment.</li>
   <li>For WhatsApp groups, send the picture with the <b>WhatsApp</b> words.</li>
   <li>Tap <b>Mark posted</b>. Your ticks stay on this phone.</li>
@@ -223,7 +223,7 @@ main{padding-top:12px;padding-bottom:40px}
 <script>
 {
 const LANGS = [['en', 'English'], ['pcm', 'Pidgin'], ['ha', 'Hausa'], ['yo', 'Yoruba'], ['ig', 'Igbo']];
-const LOOKS = [['poster', 'Poster'], ['infographic', 'Infographic'], ['fullbleed', 'Full-bleed']];
+const LOOKS = [['poster', 'Poster'], ['infographic', 'Infographic'], ['fullbleed', 'Full-bleed'], ['illustration', 'Illustration']];
 const SIZES = [['lead', 'Main 4:5'], ['status', 'Status 9:16']];
 const FMTS = [['pic', 'Picture'], ['car', 'Carousel'], ['reel', 'Reel']];
 const WORDS = [['caption', 'Caption'], ['first', 'First comment'], ['whatsapp', 'WhatsApp'], ['sms', 'SMS']];
@@ -235,6 +235,7 @@ let posted = store.get('apcPosted');
 const wide = () => matchMedia('(min-width:1100px)').matches;
 const day = () => D.days.find(d => d.day === st.d) || { items: [] };
 const pkey = it => st.d + ':' + it.slug;
+const fbase = () => (day().base || 'f/') + 'd' + st.d + '/';
 const dt = d => new Date(d.date + 'T12:00:00Z');
 const wd = d => dt(d).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'UTC' });
 
@@ -262,21 +263,22 @@ function drawWall() {
   $('#dayTitle').innerHTML = `<b>Day ${d.day}</b> · ${it.length ? it.length + ' posters. Post them through the day.' : 'being built'}`;
   if (!it.length) { $('#wall').innerHTML = `<div class="empty"><h2>${esc(d.planned || 12)} posters are being built for this day.</h2><p>${d.lead ? 'It leads with: “' + esc(d.lead) + '” ' : ''}Check back soon. Every day can be posted at any time once it is ready.</p></div>`; return; }
   $('#wall').innerHTML = it.map((x, i) => `<button type="button" class="tile${posted[pkey(x)] ? ' done' : ''}" data-i="${i}" aria-current="${i === st.i && wide()}" aria-label="${i + 1}. ${esc(x.body)}: ${esc(x.langs[st.l].headline)}">
-<span class="thumb" style="background-image:url(f/d${st.d}/s-${st.l}-${st.k}.jpg);background-size:100% ${it.length * 100}%;background-position:0 ${it.length > 1 ? 100 * i / (it.length - 1) : 0}%"></span><span class="tick">Posted</span>
+<span class="thumb" style="background-image:url(${fbase()}s-${st.l}-${st.k}.jpg);background-size:100% ${it.length * 100}%;background-position:0 ${it.length > 1 ? 100 * i / (it.length - 1) : 0}%"></span><span class="tick">Posted</span>
 <span class="cap"><span class="num">${i + 1}</span><span class="who">${esc(x.body)}</span></span></button>`).join('');
 }
 function drawPanel() {
   const it = day().items; $('#panel').style.visibility = it.length ? '' : 'hidden'; if (!it.length) { closePanel(); hash(); return; }
   st.i = Math.max(0, Math.min(st.i, it.length - 1)); const x = it[st.i], w = x.langs[st.l];
-  const src = `f/d${st.d}/${x.slug}/${st.l}/${st.k}-${st.z}.jpg`;
+  const src = `${fbase()}${x.slug}/${st.l}/${st.k}-${st.z}.jpg`;
   $('#pNum').textContent = `${st.i + 1} of ${it.length} · ${x.body}`;
-  const base = `f/d${st.d}/${x.slug}/${st.l}/`;
+  const base = `${fbase()}${x.slug}/${st.l}/${st.k}/`, ns = (w.slides || {})[st.k] || 6, LK = (LOOKS.find(l => l[0] === st.k) || [, ''])[1];
   seg($('#fmts'), FMTS, st.f, v => { st.f = v; drawPanel(); });
   $('#sizes').hidden = st.f !== 'pic'; seg($('#sizes'), SIZES, st.z, v => { st.z = v; drawPanel(); });
+  $('#pOpen').onclick = null;
   if (st.f === 'pic') { $('#shot').innerHTML = `<img src="${src}" alt="${esc(w.headline)}">`; $('#pOpen').href = src; $('#pOpen').textContent = 'Open picture to save'; $('#fmtNote').textContent = ''; }
-  else if (st.f === 'car') { $('#shot').innerHTML = `<div class="slides">${[1,2,3,4,5,6].map(n => `<a href="${base}slide-${n}.jpg" target="_blank" rel="noopener"><img loading="lazy" src="${base}slide-${n}.jpg" alt="Slide ${n}"><span>${n}/6</span></a>`).join('')}</div>`;
-    $('#pOpen').href = base + 'carousel.pdf'; $('#pOpen').textContent = 'Open carousel PDF'; $('#fmtNote').textContent = 'Swipe the slides. Tap a slide to open and save it. Post all 6 in order. Carousels use the Poster look.'; }
-  else { $('#shot').innerHTML = `<video controls playsinline preload="metadata" src="${base}reel.mp4"></video>`; $('#pOpen').href = base + 'reel.mp4'; $('#pOpen').textContent = 'Open video to save'; $('#fmtNote').textContent = '15 seconds with the campaign theme tune. For Reels, TikTok, Shorts and WhatsApp Status. Reels use the Poster look.'; }
+  else if (st.f === 'car') { $('#shot').innerHTML = `<div class="slides">${Array.from({ length: ns }, (_, j) => j + 1).map(n => `<a href="${base}slide-${n}.jpg" target="_blank" rel="noopener"><img loading="lazy" src="${base}slide-${n}.jpg" alt="Slide ${n}"><span>${n}/${ns}</span></a>`).join('')}</div>`;
+    $('#pOpen').href = '#'; $('#pOpen').textContent = 'Save carousel as PDF'; $('#pOpen').onclick = e => { e.preventDefault(); makePdf(base, ns, `${x.slug}-${st.l}-${st.k}.pdf`); }; $('#fmtNote').textContent = `Swipe the slides. Tap a slide to open and save it. Post all ${ns} in order. Made in the ${LK} look.`; }
+  else { $('#shot').innerHTML = `<video controls playsinline preload="metadata" src="${base}reel.mp4"></video>`; $('#pOpen').href = base + 'reel.mp4'; $('#pOpen').textContent = 'Open video to save'; $('#fmtNote').textContent = `15 seconds with the campaign theme tune, in the ${LK} look. For Reels, TikTok, Shorts and WhatsApp Status.`; }
   $('#pHead').textContent = w.headline;
   $('#pQuote').innerHTML = `“${esc(w.quote)}”<small>${esc(w.cite)}</small>`;
   const on = !!posted[pkey(x)]; $('#pMark').setAttribute('aria-pressed', on); $('#pMark').textContent = on ? '✓ Posted' : 'Mark posted';
@@ -285,6 +287,20 @@ function drawPanel() {
   $('#pNote').textContent = st.l === 'en' ? 'Put the first comment under your post. Use Status 9:16 for WhatsApp Status.' : 'Machine draft. Ask a native speaker to read it before you post.';
   $('#pPrev').disabled = st.i === 0; $('#pNext').disabled = st.i === it.length - 1;
   hash();
+}
+async function makePdf(base, ns, name) {
+  const b = $('#pOpen'), t = b.textContent; b.textContent = 'Making PDF…';
+  try {
+    if (!window.jspdf) await new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+    let doc = null;
+    for (let n = 1; n <= ns; n++) {
+      const blob = await (await fetch(`${base}slide-${n}.jpg`)).blob(); const url = await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(blob); });
+      const im = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = url; }); const w = im.naturalWidth, h = im.naturalHeight;
+      if (!doc) doc = new window.jspdf.jsPDF({ unit: 'px', format: [w, h], orientation: w > h ? 'l' : 'p', hotfixes: ['px_scaling'] }); else doc.addPage([w, h], w > h ? 'l' : 'p');
+      doc.addImage(url, 'JPEG', 0, 0, w, h);
+    }
+    doc.save(name); b.textContent = t;
+  } catch (e) { b.textContent = 'PDF failed. Save the slides one by one.'; }
 }
 function all() { drawControls(); drawWall(); drawProg(); drawPanel(); }
 let lastFocus = null;
