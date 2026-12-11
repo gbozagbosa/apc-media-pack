@@ -334,7 +334,7 @@ document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (
 addEventListener('resize', () => { if (wide()) closePanel(); });
 
 readHash();
-fetch('data.json').then(r => r.json()).then(j => { D = j; if (Array.isArray(D.looks) && D.looks.length) LOOKS = D.looks; if (wantLook && LOOKS.some(x => x[0] === wantLook)) st.k = wantLook; if (!LOOKS.some(x => x[0] === st.k)) st.k = LOOKS[0][0]; { const now = D.days.reduce((s,d)=>s+d.items.length,0), all_ = D.days.reduce((s,d)=>s+(d.planned||d.items.length),0); $('#count').innerHTML = `Announcements: <b>${now} / ${all_}</b> <span>(${now} ready now, ${all_} when the pack is complete)</span>`; } if (!D.days.some(d => d.day === st.d)) st.d = 1; all(); })
+fetch('data.json').then(r => r.json()).then(j => { D = j; if (Array.isArray(D.looks) && D.looks.length) LOOKS = D.looks; if (wantLook && LOOKS.some(x => x[0] === wantLook)) st.k = wantLook; if (!LOOKS.some(x => x[0] === st.k)) st.k = LOOKS[0][0]; { const now = D.days.reduce((s,d)=>s+d.items.length,0), all_ = D.days.reduce((s,d)=>s+(d.planned||d.items.length),0); $('#count').innerHTML = `Announcements: <b>${now} ready</b> / <b>${all_} pending</b> <span>- Click image to post</span>`; } if (!D.days.some(d => d.day === st.d)) st.d = 1; all(); })
   .catch(() => { $('#wall').innerHTML = '<div class="empty"><h2>The pack could not load.</h2><p>Refresh the page.</p></div>'; });
 }
 </script>
