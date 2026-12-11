@@ -153,6 +153,7 @@ main{padding-top:12px;padding-bottom:40px}
  .nav{position:static}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+a.why{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;color:#fff;font-size:13.5px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .count{margin:10px 0 0;font-size:15px;font-weight:700}.count b{font-size:20px}.count span{font-weight:400;opacity:.75;font-size:13px}
 </style>
 </head>
@@ -160,6 +161,7 @@ main{padding-top:12px;padding-bottom:40px}
 <header class="pad"><div class="wrap">
  <div class="hrow">
   <div><h1>APC Media Pack, Day 1 to Day 7<small>Sponsored by Bola Ahmed Tinubu</small></h1>
+  <a class="why" href="explainer/">&#9654; What is this site? Watch a short film</a>
   <p class="sub">Sponsored by Bola Ahmed Tinubu, Candidate for President. Pick a poster, save the picture, copy the words, post. No login.</p></div>
   <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="Menu: how to post and rules"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="lbl">How to post</span></button>
  </div>
@@ -201,7 +203,7 @@ main{padding-top:12px;padding-bottom:40px}
 <aside class="drawer" id="drawer" role="dialog" aria-label="How to post">
  <div class="dh"><b>How to post</b><button class="icon" id="dClose" aria-label="Close">✕</button></div>
  <ol>
-  <li>Pick a day, a language and a look: Poster, Infographic, Full-bleed, Illustration or Official. The carousel and the reel follow the look you pick.</li>
+  <li>Pick a day, a language and a look. The carousel and the reel follow the look you pick.</li>
   <li>Tap a poster. Choose <b>Main 4:5</b> for Facebook, Instagram and X, or <b>Status 9:16</b> for WhatsApp Status and TikTok.</li>
   <li>Pick <b>Picture</b>, <b>Carousel</b> (5 to 6 slides) or <b>Reel</b> (15-second video with the theme tune). Tap the Open button, then save it to your phone.</li>
   <li>Copy the <b>Caption</b> and paste it under the picture. Post the <b>First comment</b> as the first comment.</li>
@@ -214,16 +216,19 @@ main{padding-top:12px;padding-bottom:40px}
   <li>Do not cut off the sponsor line or the AI-picture line.</li>
   <li>Do not add facts, numbers or promises.</li>
   <li>Any day can be posted at any time. Days still being built show what is coming.</li>
+  <li>Stop posting from 08:30 on Friday 15 January 2027 until polls close on Saturday 16 January 2027 (Electoral Act 2026, section 100). The last day of campaigning is Thursday 14 January 2027. Check these dates with INEC.</li>
+  <li>Paid boosts count toward the candidate's spending limit (Electoral Act 2026, section 92).</li>
  </ul>
  <h2>About this pack</h2>
+ <p><a href="explainer/">Watch a short film</a> on what Olaiyo media packs are and how they work.</p>
  <p>Every manifesto line is quoted word for word from the APC Manifesto 2027–2031, with its page number. Facts on each poster come from the public body’s own notices; the source is printed on the poster.</p>
- <p>Pidgin, Hausa, Yoruba and Igbo words are machine drafts. Ask a native speaker to read them before you post.</p>
+ <p>Pidgin, Hausa, Yoruba and Igbo words are machine drafts. Ask a native speaker to read them before you post. Official look: a lawyer should check it before live use, because it can read as a government message.</p>
 </aside>
 
 <script>
 {
 const LANGS = [['en', 'English'], ['pcm', 'Pidgin'], ['ha', 'Hausa'], ['yo', 'Yoruba'], ['ig', 'Igbo']];
-const LOOKS = [['poster', 'Poster'], ['infographic', 'Infographic'], ['fullbleed', 'Full-bleed'], ['illustration', 'Illustration'], ['official', 'Official']];
+let LOOKS = [['poster', 'Poster']]; // replaced by data.json looks
 const SIZES = [['lead', 'Main 4:5'], ['status', 'Status 9:16']];
 const FMTS = [['pic', 'Picture'], ['car', 'Carousel'], ['reel', 'Reel']];
 const WORDS = [['caption', 'Caption'], ['first', 'First comment'], ['whatsapp', 'WhatsApp'], ['sms', 'SMS']];
@@ -239,7 +244,8 @@ const fbase = () => (day().base || 'f/') + 'd' + st.d + '/';
 const dt = d => new Date(d.date + 'T12:00:00Z');
 const wd = d => dt(d).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'UTC' });
 
-function readHash() { const m = /^#d(\d)-(\w+)-(\w+)(?:-(\d+))?$/.exec(location.hash); if (!m) return; st.d = +m[1]; if (LANGS.some(x => x[0] === m[2])) st.l = m[2]; if (LOOKS.some(x => x[0] === m[3])) st.k = m[3]; if (m[4]) st.i = +m[4] - 1; }
+let wantLook = null;
+function readHash() { const m = /^#d(\d)-(\w+)-(\w+)(?:-(\d+))?$/.exec(location.hash); if (!m) return; st.d = +m[1]; if (LANGS.some(x => x[0] === m[2])) st.l = m[2]; wantLook = m[3]; if (m[4]) st.i = +m[4] - 1; }
 function hash() { history.replaceState(null, '', `#d${st.d}-${st.l}-${st.k}-${st.i + 1}`); }
 function seg(el, list, cur, set) {
   el.innerHTML = list.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === cur}">${esc(t)}</button>`).join('');
@@ -280,7 +286,7 @@ function drawPanel() {
     $('#pOpen').href = '#'; $('#pOpen').textContent = 'Save carousel as PDF'; $('#pOpen').onclick = e => { e.preventDefault(); makePdf(base, ns, `${x.slug}-${st.l}-${st.k}.pdf`); }; $('#fmtNote').textContent = `Swipe the slides. Tap a slide to open and save it. Post all ${ns} in order. Made in the ${LK} look.`; }
   else { $('#shot').innerHTML = `<video controls playsinline preload="metadata" src="${base}reel.mp4"></video>`; $('#pOpen').href = base + 'reel.mp4'; $('#pOpen').textContent = 'Open video to save'; $('#fmtNote').textContent = `15 seconds with the campaign theme tune, in the ${LK} look. For Reels, TikTok, Shorts and WhatsApp Status.`; }
   $('#pHead').textContent = w.headline;
-  $('#pQuote').innerHTML = `“${esc(w.quote)}”<small>${esc(w.cite)}</small>`;
+  $('#pQuote').innerHTML = w.quote ? `“${esc(w.quote)}”<small>${esc(w.cite)}</small>` : ''; $('#pQuote').hidden = !w.quote;
   const on = !!posted[pkey(x)]; $('#pMark').setAttribute('aria-pressed', on); $('#pMark').textContent = on ? '✓ Posted' : 'Mark posted';
   $('#wtabs').innerHTML = WORDS.map(([k, t]) => `<button type="button" role="tab" data-k="${k}" aria-selected="${k === st.w}">${t}</button>`).join('');
   $('#wText').textContent = w[st.w]; $('#wCopy').textContent = 'Copy';
@@ -328,7 +334,7 @@ document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (
 addEventListener('resize', () => { if (wide()) closePanel(); });
 
 readHash();
-fetch('data.json').then(r => r.json()).then(j => { D = j; { const now = D.days.reduce((s,d)=>s+d.items.length,0), all_ = D.days.reduce((s,d)=>s+(d.planned||d.items.length),0); $('#count').innerHTML = `Announcements: <b>${now} / ${all_}</b> <span>(${now} ready now, ${all_} when the pack is complete)</span>`; } if (!D.days.some(d => d.day === st.d)) st.d = 1; all(); })
+fetch('data.json').then(r => r.json()).then(j => { D = j; if (Array.isArray(D.looks) && D.looks.length) LOOKS = D.looks; if (wantLook && LOOKS.some(x => x[0] === wantLook)) st.k = wantLook; if (!LOOKS.some(x => x[0] === st.k)) st.k = LOOKS[0][0]; { const now = D.days.reduce((s,d)=>s+d.items.length,0), all_ = D.days.reduce((s,d)=>s+(d.planned||d.items.length),0); $('#count').innerHTML = `Announcements: <b>${now} / ${all_}</b> <span>(${now} ready now, ${all_} when the pack is complete)</span>`; } if (!D.days.some(d => d.day === st.d)) st.d = 1; all(); })
   .catch(() => { $('#wall').innerHTML = '<div class="empty"><h2>The pack could not load.</h2><p>Refresh the page.</p></div>'; });
 }
 </script>
